@@ -50,7 +50,7 @@ All numerical study cases remain illustrative until adopted. Checking off a task
 - [ ] **B03 — Export the logo set:** provide horizontal, stacked and symbol-only versions, including transparent raster files and editable vector masters.
 - [ ] **B04 — Check reproduction:** prepare one-colour/reversed versions and test small markings, clear space and minimum sizes.
 - [ ] **B05 — Write the visual design guide:** define silhouettes, detail density, predominantly white finishes, functional colour coding, organisation markings and crew suits.
-- [ ] **B06 — Name the remaining assets:** review the [proposed product names](docs/wave-1-vehicles.md#naming-roster): Wren (utility tug), Heron (lunar container lander), Haven (lunar outpost playset) and Scout (included rover). Product recommendations are documented; creator acceptance and its decision-log entry remain open. Develop character/organisation names where needed.
+- [ ] **B06 — Name the remaining assets:** product naming is complete: Wren (utility tug), Heron (lunar container lander), Haven (lunar outpost playset) and Scout (included rover) are accepted in [DEC-008](docs/decision-log.md#dec-008--keep-wren-heron-haven-and-scout) and the [naming roster](docs/wave-1-vehicles.md#naming-roster). Character/organisation naming remains open.
 
 The toyline name **Crossroads 2081**, station name **Crossroads**, ship name **Kestrel** and selection of **logo C** are already settled.
 
