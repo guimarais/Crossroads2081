@@ -11,8 +11,12 @@ Crossroads 2081 is the chosen toyline name. Space 2081 was the earlier working t
 | Toyline | **Crossroads 2081** |
 | LEO assembly and servicing station | **Crossroads** |
 | Earth–Moon cargo ship | **Kestrel** |
+| Utility tug | **Wren** |
+| Lunar container lander | **Heron** |
+| Lunar outpost playset | **Haven** |
+| Included lunar rover | **Scout** |
 
-Other vehicle, playset, character and organisation names remain open. The toyline and the station have distinct names: Crossroads 2081 and Crossroads respectively.
+All names above are accepted. The creator kept Wren, Heron, Haven and Scout on 29 November 2026; see [DEC-008](decision-log.md#dec-008--keep-wren-heron-haven-and-scout) and the [Wave 1 naming roster](wave-1-vehicles.md#naming-roster) for the rationale. Haven includes Scout, its rover. Character and organisation names remain open. The toyline and the station have distinct names: Crossroads 2081 and Crossroads respectively.
 
 ## 1. What the line is
 
@@ -35,7 +39,7 @@ The line should make collectors want to handle it: move crew, unload equipment, 
 | Geography | Earth–Moon operations, with preparation for a forthcoming Mars mission. The history of earlier Mars exploration is not defined. |
 | Scale | One consistent 1:72 scale across the line. |
 | Main gimmick | Carried vehicles plus interchangeable functional mission modules. |
-| Current wave | Five headline entries: Crossroads orbital station, Kestrel cargo ship, utility tug, lunar container lander and lunar outpost playset including its rover. There are six physical designs when the included rover is counted. Other retail bundling remains open. |
+| Current wave | Five headline entries: Crossroads orbital station, Kestrel cargo ship, Wren utility tug, Heron lunar container lander and Haven lunar outpost playset including its Scout rover. There are six physical designs when the included rover is counted. Other retail bundling remains open. |
 | Development stage | First-wave concepts, basic layouts and feasibility. Detailed flight engineering and production planning are later work. |
 | Operation | Predominantly manual mechanisms that hold useful positions. Powered features have not been individually selected. |
 | Product completeness | Each principal retail release should include what it needs to perform its core activity. Actual bundles and inventories remain open. |

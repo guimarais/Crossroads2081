@@ -26,15 +26,15 @@ For the prioritised action checklist, see [outstanding tasks](TASKS.md).
 
 1. **Crossroads — modular orbital assembly station:** a four-person LEO workshop and construction yard.
 2. **Kestrel — Earth–Moon cargo ship:** a two-person orbital transport carrying two standard containers and a separate utility tug.
-3. **Utility tug:** a one-person chemical-propelled craft for local handling, inspection and assistance.
-4. **Lunar container lander:** a two-person chemical-propelled vehicle that lifts and lowers one container with its own hoist.
-5. **Lunar outpost playset, including rover:** a short-stay two-person surface base built around a delivered pressure module, supplied with a two-person unpressurised battery rover.
+3. **Wren — utility tug:** a one-person chemical-propelled craft for local handling, inspection and assistance.
+4. **Heron — lunar container lander:** a two-person chemical-propelled vehicle that lifts and lowers one container with its own hoist.
+5. **Haven — lunar outpost playset, including Scout rover:** a short-stay two-person surface base built around a delivered pressure module, supplied with a two-person unpressurised battery rover.
 
 These are five headline entries and six physical designs: the rover remains a vehicle but is included with the lunar outpost instead of occupying a standalone Wave 1 entry. Other bundles, complete inventories, prices and release packaging are not defined.
 
-The two confirmed carrying relationships are **Kestrel → utility tug** and **lander → container → rover**. Carrying a complete lunar lander aboard Kestrel has not been established.
+The two confirmed carrying relationships are **Kestrel → Wren utility tug** and **Heron lander → container → Scout rover**. Carrying a complete lunar lander aboard Kestrel has not been established.
 
-Crossroads 2081 names the toyline; Crossroads names its LEO station.
+Crossroads 2081 names the toyline; Crossroads names its LEO station. All six names in the [Wave 1 naming roster](docs/wave-1-vehicles.md#naming-roster) are accepted. The selection of Wren, Heron, Haven and Scout is recorded in [DEC-008](docs/decision-log.md#dec-008--keep-wren-heron-haven-and-scout).
 
 The lunar outpost expands with Earth-built container modules: Earth launch → orbital logistics/LEO yard as required → cargo ship → lunar orbit → container lander → outpost. The lander delivers and positions the modules; local assembly joins them into usable surface infrastructure. The simple outpost is distinct from the larger mining and propellant industry in the background.
 

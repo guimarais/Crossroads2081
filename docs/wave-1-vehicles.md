@@ -2,17 +2,32 @@
 
 **Baseline:** 29 November 2026. These are provisional concept descriptions, not finished engineering specifications.
 
-Read the [project brief](project-brief.md) for the line's purpose and decision status, and [physics and engineering](physics-and-engineering.md) for the reasoning. **Crossroads** is the chosen name of the LEO station and **Kestrel** the Earth–Moon cargo ship. Other vehicle/playset names below are descriptive placeholders; character names remain open.
+Read the [project brief](project-brief.md) for the line's purpose and decision status, and [physics and engineering](physics-and-engineering.md) for the reasoning. All six names in the [naming roster](#naming-roster) are accepted; functional descriptions remain in use alongside them. Character and organisation names remain open.
 
 ## 1. Wave overview
+
+### Naming roster
+
+| Physical design | Name | Status | Reason for the name |
+|---|---|---|---|
+| Orbital assembly station | **Crossroads** | Accepted — DEC-005 | Established identity for the orbital assembly and servicing yard. |
+| Earth–Moon cargo ship | **Kestrel** | Accepted — DEC-005 | Established identity for the reusable orbital transport. |
+| Utility tug | **Wren** | Accepted — DEC-008 | A small, lively bird suggests the compact craft's nimble local handling and servicing role. |
+| Lunar container lander | **Heron** | Accepted — DEC-008 | A long-legged bird echoes the raised chassis and careful placement of loads. |
+| Lunar outpost playset | **Haven** | Accepted — DEC-008 | A simple, welcoming name for a short-stay exploration base. |
+| Included lunar rover | **Scout** | Accepted — DEC-008 | A familiar word for exploring nearby terrain and inspecting surface sites. |
+
+The creator accepted Wren, Heron, Haven and Scout on 29 November 2026; see [DEC-008](decision-log.md#dec-008--keep-wren-heron-haven-and-scout). All are short single words with distinct sounds and straightforward spelling. The bird names suit the two working craft alongside Kestrel without forcing every design into the same theme. Haven is the outpost playset **including Scout, its rover**; Scout is not a separate Wave 1 headline entry. Crossroads 2081 remains the toyline name.
+
+### Headline entries
 
 | Headline entry | Main job | Crew capacity target | Modular relationship |
 |---|---|---:|---|
 | Crossroads — orbital assembly station | Assemble, inspect and service delivered spacecraft hardware in LEO | 4 resident crew | Receives functional modules and visiting vehicles; provides assembly and handling positions. |
 | Kestrel — Earth–Moon cargo ship | Reusable orbital transport of modules, supplies and smaller craft | 2 normal operating crew | Two external standard containers, plus a separate utility-tug berth; at least one occupied pressure-module connection. |
-| Utility tug | Local module positioning, inspection, servicing and assistance | 1 crew position | Travels aboard the cargo ship; uses small interchangeable equipment. |
-| Lunar container lander | Transfer crew and one modular load between lunar orbit and the surface | 2 crew | Lowers and lifts one container with its own mechanism; delivers the rover's carrier. |
-| Lunar outpost playset, including rover | Short surface stays, science, servicing and a destination for delivered modules | 2 outpost occupants; included rover seats 2 suited crew | Starts around a standard pressure module; grows with Earth-built modules. Its rover remains container-transportable. |
+| Wren — utility tug | Local module positioning, inspection, servicing and assistance | 1 crew position | Travels aboard the cargo ship; uses small interchangeable equipment. |
+| Heron — lunar container lander | Transfer crew and one modular load between lunar orbit and the surface | 2 crew | Lowers and lifts one container with its own mechanism; delivers the rover's carrier. |
+| Haven — lunar outpost playset, including Scout rover | Short surface stays, science, servicing and a destination for delivered modules | 2 outpost occupants; included rover seats 2 suited crew | Starts around a standard pressure module; grows with Earth-built modules. Its rover remains container-transportable. |
 
 Capacities describe operating positions, not a complete crew inventory or a maximum emergency occupancy rating. There are five headline entries and six physical designs. The lunar outpost includes the rover; it replaces the former standalone rover entry. Other retail bundling and included inventories remain open.
 
@@ -112,7 +127,7 @@ The Earth-side berth and nuclear operating arrangements need work. Docking a pre
 
 Refuelling exists at both ends in the setting. The lunar end does not require a permanent orbital base or depot: a lander or tanker can deliver to the ship directly. Exact lunar orbit, transfer process and bulk supply capacity remain open. The small lander's one-container capacity does not automatically refill the nuclear transport in one sortie.
 
-## 4. Utility tug
+## 4. Wren — utility tug
 
 ### Identity and practical purpose
 
@@ -136,7 +151,7 @@ Size, mass, chemical propellant, manoeuvre budget and tow rating are unset. “R
 
 Thruster clearance, reaction loads and stable attachment to a handled module must be represented in its layout.
 
-## 5. Lunar container lander
+## 5. Heron — lunar container lander
 
 ### Identity and practical purpose
 
@@ -184,7 +199,7 @@ Carrying an appropriate tank container could support a limited propellant delive
 
 The lander could park/refuel on the surface between visits or wait in orbit within its endurance; its normal parking and refuelling pattern is still open.
 
-## 6. Lunar outpost playset, including rover
+## 6. Haven — lunar outpost playset, including Scout rover
 
 ### Identity and practical purpose
 
@@ -226,7 +241,7 @@ An expansion module must satisfy the lander's gross-mass and centre-of-mass limi
 
 The landing/unloading area should be separated from the occupied outpost in the fictional operating layout, accounting for plume and ejecta effects. Display positions can compress distances. The playset is a small exploration base, not the offstage mine, refinery or bulk-fuelling facility.
 
-## 7. Included lunar rover
+## 7. Scout — included lunar rover
 
 ### Identity and practical purpose
 
@@ -275,7 +290,7 @@ A container carrying drones is an accepted type of load. Specific drone designs,
 
 ## 9. Shared visual and product requirements
 
-White predominates. Functional colour coding helps identify interfaces and equipment; organisational liveries distinguish civilian users. The toyline is Crossroads 2081, the LEO station is Crossroads and the Earth–Moon cargo ship is Kestrel. Remaining product/organisation names, colours, symbols and typography are not chosen.
+White predominates. Functional colour coding helps identify interfaces and equipment; organisational liveries distinguish civilian users. The toyline is Crossroads 2081; the six accepted design names are in the [naming roster](#naming-roster). Character and organisation names, colours, symbols and typography remain open.
 
 Moving mechanisms are predominantly manual and should hold useful positions. Structural connections lock positively and release by hand. Exact materials, hinges, latches, magnets and manufacturing processes require prototypes.
 

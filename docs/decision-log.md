@@ -128,3 +128,20 @@ The creator selected **C — Open crossroads**. Preserve its simple lettering, o
 The [selected logo board](../assets/branding/selected-logo-board.png) is recorded in the [branding index](../assets/branding/README.md). A and B remain archived alternatives. The earlier recommendation of B is superseded.
 
 Production vector geometry, exact typography and colour specifications, transparent exports and small-size/one-colour verification remain open; selecting C does not imply those assets already exist.
+
+## DEC-008 — Keep Wren, Heron, Haven and Scout
+
+**Date:** 29 November 2026
+
+**Status:** accepted names.
+
+The creator accepted all four proposed names:
+
+- **Wren** — utility tug.
+- **Heron** — lunar container lander.
+- **Haven** — lunar outpost playset.
+- **Scout** — included lunar rover.
+
+The [Wave 1 naming roster](wave-1-vehicles.md#naming-roster) records the rationale for each name. Crossroads 2081 remains the toyline name, Crossroads the station and Kestrel the cargo ship.
+
+Haven includes Scout; there are still five headline entries and six physical designs. This naming decision does not change roles, capabilities, engineering assumptions or carrying relationships. Character and organisation names remain open.

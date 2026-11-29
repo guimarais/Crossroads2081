@@ -85,7 +85,7 @@ Keep failed attempts and the resulting changes. Physical observations should be 
 
 | Proposed document | What it should contain | When to write it |
 |---|---|---|
-| **Visual design guide** — docs/visual-design-guide.md | Shape language, finishes, colours, organisation markings, suits, typography and remaining product names. Preserve Crossroads 2081 for the line, Crossroads for the station and Kestrel for the transport. | After rough packaging and silhouettes work; before detailed illustration. |
+| **Visual design guide** — docs/visual-design-guide.md | Shape language, finishes, colours, organisation markings, suits and typography. Carry forward the six accepted design names in the [Wave 1 naming roster](wave-1-vehicles.md#naming-roster). Preserve Crossroads 2081 for the line. | After rough packaging and silhouettes work; before detailed illustration. |
 | **Setting and organisation guide** — docs/setting-guide.md | Earth–Moon geography, civilian organisations, industrial economy, Mars programme, background vehicles and operational tone. | Expand only enough to support the first-wave missions, then grow with the line. |
 | **Terminology glossary** — docs/glossary.md | Container, pressure module, carrier, tug, lander, docking, berthing, fuel, propellant, reactor, RTG and the chosen vehicle names. | Before several people write specs or story material. |
 | **Source register** — research/sources.md | Primary document titles, authors, dates, sections/pages, access dates and which claims rely on them. | When the bibliography becomes hard to maintain inside the physics document. |

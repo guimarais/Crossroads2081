@@ -7,15 +7,15 @@
 
 - Crossroads, the orbital assembly station, is in LEO.
 - There is **no lunar orbital base**.
-- Kestrel, the Earth–Moon cargo ship, transports two standard loads and its utility tug between Earth orbit and the lunar operating region.
-- The lunar lander carries one container between orbit and the surface.
-- The lunar outpost includes the rover and a simple surface container-transport function.
+- Kestrel, the Earth–Moon cargo ship, transports two standard loads and Wren, its utility tug, between Earth orbit and the lunar operating region.
+- Heron, the lunar container lander, carries one container between orbit and the surface.
+- Haven, the lunar outpost, includes Scout, its rover, and a simple surface container-transport function.
 - Expansion modules are made on Earth.
 - Propellant production and larger industrial services exist in the background. The small playset is not the refinery.
 
 **Proposed operating pattern:** the lander meets the visiting cargo ship directly. Apollo demonstrates the general principle of lunar-orbit rendezvous between a landing craft and a separate transport spacecraft without an intervening station. It does not establish our reusable cargo handling, mass ratings or propellant-transfer system. [NASA, The Apollo Program](https://www.nasa.gov/the-apollo-program/)
 
-References below to the LEO yard mean Crossroads; references to the carrier or cargo ship mean Kestrel.
+References below to the LEO yard mean Crossroads; references to the carrier or cargo ship mean Kestrel. The tug is Wren, the lander is Heron, the outpost is Haven and its included rover is Scout. All names in the [Wave 1 naming roster](wave-1-vehicles.md#naming-roster) are accepted; the functional descriptions used here retain their existing meanings.
 
 “Lunar orbit” is a trajectory and rendezvous destination. It does not require a physical platform.
 
