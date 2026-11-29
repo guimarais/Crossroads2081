@@ -34,7 +34,7 @@ These are five headline entries and six physical designs: the rover remains a ve
 
 The two confirmed carrying relationships are **Kestrel → utility tug** and **lander → container → rover**. Carrying a complete lunar lander aboard Kestrel has not been established.
 
-Crossroads 2081 names the toyline; Crossroads names its LEO station.
+Crossroads 2081 names the toyline; Crossroads names its LEO station. The [Wave 1 naming roster](docs/wave-1-vehicles.md#naming-roster) recommends **Wren** for the utility tug, **Heron** for the lunar container lander, **Haven** for the lunar outpost playset and **Scout** for its included rover. These four names are proposed and await creator acceptance; Crossroads and Kestrel remain accepted.
 
 The lunar outpost expands with Earth-built container modules: Earth launch → orbital logistics/LEO yard as required → cargo ship → lunar orbit → container lander → outpost. The lander delivers and positions the modules; local assembly joins them into usable surface infrastructure. The simple outpost is distinct from the larger mining and propellant industry in the background.
 

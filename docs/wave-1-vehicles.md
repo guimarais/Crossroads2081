@@ -2,9 +2,24 @@
 
 **Baseline:** 29 November 2026. These are provisional concept descriptions, not finished engineering specifications.
 
-Read the [project brief](project-brief.md) for the line's purpose and decision status, and [physics and engineering](physics-and-engineering.md) for the reasoning. **Crossroads** is the chosen name of the LEO station and **Kestrel** the Earth–Moon cargo ship. Other vehicle/playset names below are descriptive placeholders; character names remain open.
+Read the [project brief](project-brief.md) for the line's purpose and decision status, and [physics and engineering](physics-and-engineering.md) for the reasoning. **Crossroads** is the chosen name of the LEO station and **Kestrel** the Earth–Moon cargo ship. The four additional names in the [naming roster](#naming-roster) are proposals awaiting creator acceptance; functional descriptions remain in use below. Character and organisation names remain open.
 
 ## 1. Wave overview
+
+### Naming roster
+
+| Physical design | Name | Status | Reason for the name |
+|---|---|---|---|
+| Orbital assembly station | **Crossroads** | Accepted — DEC-005 | Established identity for the orbital assembly and servicing yard. |
+| Earth–Moon cargo ship | **Kestrel** | Accepted — DEC-005 | Established identity for the reusable orbital transport. |
+| Utility tug | **Wren** | Proposed | A small, lively bird suggests the compact craft's nimble local handling and servicing role. |
+| Lunar container lander | **Heron** | Proposed | A long-legged bird echoes the raised chassis and careful placement of loads. |
+| Lunar outpost playset | **Haven** | Proposed | A simple, welcoming name for a short-stay exploration base. |
+| Included lunar rover | **Scout** | Proposed | A familiar word for exploring nearby terrain and inspecting surface sites. |
+
+Wren, Heron, Haven and Scout are preferred recommendations, not accepted names. All are short single words with distinct sounds and straightforward spelling. The bird names suit the two working craft alongside Kestrel without forcing every design into the same theme. Haven is the outpost playset **including Scout, its rover**; Scout is not a separate Wave 1 headline entry. Crossroads 2081 remains the toyline name.
+
+### Headline entries
 
 | Headline entry | Main job | Crew capacity target | Modular relationship |
 |---|---|---:|---|
@@ -275,7 +290,7 @@ A container carrying drones is an accepted type of load. Specific drone designs,
 
 ## 9. Shared visual and product requirements
 
-White predominates. Functional colour coding helps identify interfaces and equipment; organisational liveries distinguish civilian users. The toyline is Crossroads 2081, the LEO station is Crossroads and the Earth–Moon cargo ship is Kestrel. Remaining product/organisation names, colours, symbols and typography are not chosen.
+White predominates. Functional colour coding helps identify interfaces and equipment; organisational liveries distinguish civilian users. The toyline is Crossroads 2081, the LEO station is Crossroads and the Earth–Moon cargo ship is Kestrel. The [naming roster](#naming-roster) proposes Wren, Heron, Haven and Scout for the remaining physical designs; creator acceptance is still open. Character and organisation names, colours, symbols and typography remain open.
 
 Moving mechanisms are predominantly manual and should hold useful positions. Structural connections lock positively and release by hand. Exact materials, hinges, latches, magnets and manufacturing processes require prototypes.
 

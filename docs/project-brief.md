@@ -12,7 +12,7 @@ Crossroads 2081 is the chosen toyline name. Space 2081 was the earlier working t
 | LEO assembly and servicing station | **Crossroads** |
 | Earth–Moon cargo ship | **Kestrel** |
 
-Other vehicle, playset, character and organisation names remain open. The toyline and the station have distinct names: Crossroads 2081 and Crossroads respectively.
+The [Wave 1 naming roster](wave-1-vehicles.md#naming-roster) proposes **Wren** for the utility tug, **Heron** for the lunar container lander, **Haven** for the lunar outpost playset and **Scout** for its included rover. These recommendations await creator acceptance and do not extend the accepted-name table above. Character and organisation names remain open. The toyline and the station have distinct names: Crossroads 2081 and Crossroads respectively.
 
 ## 1. What the line is
 

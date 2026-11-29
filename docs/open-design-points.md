@@ -121,7 +121,7 @@ The standalone-completeness requirement is already accepted. The inventory is ne
 
 The selected logo is [C — Open crossroads](../assets/branding/README.md), with simple uppercase lettering and horizontal/stacked/symbol arrangements. Prepare its production geometry, typeface specification, colour values, transparent/vector exports and small-size/one-colour checks. Logo-direction selection is resolved; A and B are archived alternatives.
 
-- Names for the tug, lander, lunar outpost, rover, characters and organisations. The toyline is Crossroads 2081; the LEO station is Crossroads and the Earth–Moon ship is Kestrel.
+- Creator acceptance of the [proposed product names](wave-1-vehicles.md#naming-roster): Wren (utility tug), Heron (lunar container lander), Haven (lunar outpost playset) and Scout (included rover). Record accepted names in the decision log and reconcile affected summaries after selection. Character and organisation names remain open. The toyline is Crossroads 2081; the LEO station is Crossroads and the Earth–Moon ship is Kestrel.
 - Organisation names, symbols and liveries.
 - Colour-coding rules and interface markings.
 - Crew suit language, proportions and character presentation.
