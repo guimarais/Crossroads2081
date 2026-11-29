@@ -1,2 +1,57 @@
-# Crossroads2081
-Hypothetical toy line of my own device
+# Crossroads 2081 — toyline design documentation
+
+**Crossroads 2081 is an adult collector toyline about cooperative space exploration, rescue, servicing and construction.** The current first wave contains five headline entries at 1:72 scale, including a lunar outpost playset supplied with its rover. Six physical designs are connected by interchangeable mission modules, standard cargo carriers and smaller vehicles carried by larger ones.
+
+The setting is Earth–Moon space around 2081, with preparations for a forthcoming Mars mission. The technology must follow known physics. The designs and dimensions are provisional; this is a concept project, not a flight-ready spacecraft programme or a manufacturing specification.
+
+This documentation captures the material decisions, reasoning and unresolved issues from the design session of **29 November 2026**. A new reader should not need the chat to understand the project. It is a structured record, rather than a verbatim transcript.
+
+## Start here
+
+For the prioritised action checklist, see [outstanding tasks](TASKS.md).
+
+| Document | What it tells you |
+|---|---|
+| [Project brief and decision record](docs/project-brief.md) | Audience, purpose, setting, agreed working requirements, the status of decisions and important changes of direction. |
+| [Wave 1 vehicles and playsets](docs/wave-1-vehicles.md) | The five headline entries and included rover: jobs, crew, modules, carrying relationships and unresolved details. |
+| [Physics and engineering rationale](docs/physics-and-engineering.md) | Extensive physical reasoning, NASA references, equations, worked examples, engineering assumptions and acceptable toy liberties. |
+| [Missing design points](docs/open-design-points.md) | Prioritised decisions and calculations still needed, with the information required to close each one. |
+| [Documentation roadmap](docs/documentation-roadmap.md) | Other documents and drawings needed to move from this concept record to a reviewable design and eventually a product. |
+| [Decision/change log](docs/decision-log.md) | Changes after the initial documentation baseline, including the lunar outpost and rover bundle. |
+| [Mission architecture draft](docs/mission-architecture.md) | Direct carrier/lander rendezvous, surface delivery and installation, return missions and remaining logistics choices. |
+| [Selected logo and branding](assets/branding/README.md) | Selected option C, with horizontal/stacked/symbol arrangements and links to the concept archive and prompts. |
+| [Original physical-feasibility audit](research/physical-feasibility.md) | The dated research assessment underpinning the physics document, including illustrative calculations and primary-source links. |
+
+## The current first wave
+
+1. **Crossroads — modular orbital assembly station:** a four-person LEO workshop and construction yard.
+2. **Kestrel — Earth–Moon cargo ship:** a two-person orbital transport carrying two standard containers and a separate utility tug.
+3. **Utility tug:** a one-person chemical-propelled craft for local handling, inspection and assistance.
+4. **Lunar container lander:** a two-person chemical-propelled vehicle that lifts and lowers one container with its own hoist.
+5. **Lunar outpost playset, including rover:** a short-stay two-person surface base built around a delivered pressure module, supplied with a two-person unpressurised battery rover.
+
+These are five headline entries and six physical designs: the rover remains a vehicle but is included with the lunar outpost instead of occupying a standalone Wave 1 entry. Other bundles, complete inventories, prices and release packaging are not defined.
+
+The two confirmed carrying relationships are **Kestrel → utility tug** and **lander → container → rover**. Carrying a complete lunar lander aboard Kestrel has not been established.
+
+Crossroads 2081 names the toyline; Crossroads names its LEO station.
+
+The lunar outpost expands with Earth-built container modules: Earth launch → orbital logistics/LEO yard as required → cargo ship → lunar orbit → container lander → outpost. The lander delivers and positions the modules; local assembly joins them into usable surface infrastructure. The simple outpost is distinct from the larger mining and propellant industry in the background.
+
+There is **no lunar orbital base**. The proposed handoff is direct rendezvous between the cargo ship and lander. The lunar playset includes a simple surface container-transport function; a low trolley and manual winch are the current mechanism proposal.
+
+## How to read decision status
+
+- **Accepted working requirement:** explicitly agreed during the session. Still subject to revision, as requested by the creator.
+- **Provisional design target:** an agreed starting dimension, arrangement or feature that needs checking.
+- **Recommendation:** a proposed solution that has not been finally selected.
+- **Open:** a decision, specification or calculation that is still missing.
+- **Illustrative calculation:** a transparent example, not a vehicle rating or proof of feasibility.
+
+The project brief records creative intent. The vehicle document describes the current concepts. The physics document explains their constraints. If they conflict, record the conflict and resolve it; do not silently turn a research assumption into an accepted decision.
+
+## The most important unresolved points
+
+The cargo ship's final propulsion system and mass budget; container gross-mass limits; lunar staging orbit; nuclear operations near the LEO base; lander delivery and pickup ratings; habitable layouts and mission durations; the lunar outpost's power, surface supports and expansion connections; detailed toy mechanisms; and the included module inventory beyond the confirmed outpost/rover bundle.
+
+NASA documents establish relevant physics, technology and precedents. They do **not** validate these particular vehicles. Physical toy prototypes are also still required, especially for 25 mm figures, small joints, magnetic attachment and structural connectors.
