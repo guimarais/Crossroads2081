@@ -100,9 +100,9 @@ A low-pressure, heat-pipe-cooled fast-spectrum lunar fission plant is a **candid
 
 ## 6. Lunar outpost and background infrastructure
 
-The lunar outpost is now part of Wave 1. It is a compact two-person exploration base for short stays, science, equipment servicing and rover excursions, built around one delivered standard pressure module. The playset includes the rover, which replaces its former standalone Wave 1 entry.
+The lunar outpost is now part of Wave 1. It is a compact two-person exploration base for short stays, science, equipment servicing and rover excursions. The starter includes a habitat container, a separate EVA airlock container sized for two suited people, and the rover with its carrier. The rover replaces its former standalone Wave 1 entry.
 
-Expansion modules are manufactured on Earth and brought to the Moon through the orbital transport network. They must fit the standard envelope and the receiving vehicles' eventual mass/handling ratings. They become functional base extensions after surface installation; the base's own complete layout, power source, airlock/access arrangement and intended stay duration remain open.
+Expansion modules are manufactured on Earth and brought to the Moon through the orbital transport network. They must fit the standard envelope and the receiving vehicles' eventual mass/handling ratings. They become functional base extensions after surface installation; the base's complete layout, power source, detailed airlock/access geometry and intended stay duration remain open. Surface access uses a deployable platform and steps. Each connected pressure module retains a closable hatch, with a short sealed coupling between modules.
 
 Surface supports, utility frames, communications/science equipment and a rover charging position are proposed implementation elements. Their exact form and included inventory are not yet approved. The base is not a full mining plant or propellant refinery.
 

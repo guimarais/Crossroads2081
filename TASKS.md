@@ -1,6 +1,6 @@
 # Crossroads 2081 — outstanding tasks
 
-Updated: **29 November 2026**.
+Updated: **30 November 2026**.
 
 This is the actionable completion checklist. Use [open design points](docs/open-design-points.md) for detailed rationale and dependencies, the [project brief](docs/project-brief.md) for accepted decisions, and the [documentation roadmap](docs/documentation-roadmap.md) for document contents.
 
@@ -15,18 +15,20 @@ All numerical study cases remain illustrative until adopted. Checking off a task
 - [ ] **M05 — Define the lander's flight cycle:** select chemical propellant, parking location, refuelling pattern, dry-mass allowance and descent/ascent reserves; calculate useful delivery and pickup ratings.
 - [ ] **M06 — Design direct orbital handoff:** draw Kestrel/lander rendezvous, crew transfer, container alignment, grapple/handling and separation. Size any temporary waiting capability without a lunar orbital base.
 - [ ] **M07 — Size background propellant support:** document surface production, electrical power, storage, bulk delivery and direct tanker/customer transfer assumptions. Establish what the small lander can actually supply.
-- [ ] **M08 — Define the outpost's minimum operating case:** choose stay duration, power, life support, ingress/airlock, thermal/radiation provisions and stable surface support for the two-person starter module.
+- [ ] **M08 — Define the outpost's minimum operating case:** choose stay duration, power, life support, airlock layout, thermal/radiation provisions and stable surface support for the two-person starter habitat and separate two-person EVA airlock.
 
 **Suggested starting sequence:** M01 → M02 → M03/M05. Develop rough layouts alongside the budgets; use their conflicts to revise provisional assumptions.
 
-## 2. Draw and describe all six physical designs
+## 2. Develop basic designs for every vehicle and base or habitat
 
-- [ ] **D01 — Crossroads station:** produce dimensioned views showing its three pressure modules, hub, airlock, arm, assembly frame, docking clearance, solar arrays and radiators.
-- [ ] **D02 — Kestrel:** fit crew accommodation, two cargo positions, separate tug berth, one occupied pressure-module connection, credible tanks, shielding and propulsion into the target envelope.
-- [ ] **D03 — Utility tug:** set dimensions, cockpit/enclosure, tools, grapples, local manoeuvre budget, tow limits and rescue arrangement.
-- [ ] **D04 — Container lander:** draw loaded, unloaded and hoisting configurations; check belly clearance, legs, centre of mass, flight locks, engine placement and plume/ejecta protection.
-- [ ] **D05 — Lunar outpost:** draw the starter playset and an expanded configuration using Earth-built modules; allocate receiving positions, supports, access and utilities.
-- [ ] **D06 — Included rover:** define chassis, seated crew clearance, packed envelope, batteries, tools, restraints and unloading method; establish excursion and rescue/return limits.
+Basic design for each vehicle and base/habitat includes its silhouette, major component arrangement, crew and payload layout, interfaces and core play activity. Start with rough layouts, then develop the dimensioned views below. Maintain each design in its [working document](docs/designs/index.md); creating the document does not complete the design task.
+
+- [ ] **D01 — Crossroads station:** develop the [basic design](docs/designs/crossroads-station.md) and produce dimensioned views showing its three pressure modules, hub, airlock, arm, assembly frame, docking clearance, solar arrays and radiators.
+- [ ] **D02 — Kestrel:** develop the [basic design](docs/designs/kestrel.md); fit crew accommodation, two cargo positions, separate tug berth, one occupied pressure-module connection, credible tanks, shielding and propulsion into the target envelope.
+- [ ] **D03 — Utility tug:** develop the [basic design](docs/designs/utility-tug.md); set dimensions, cockpit/enclosure, tools, grapples, local manoeuvre budget, tow limits and rescue arrangement.
+- [ ] **D04 — Container lander:** develop the [basic design](docs/designs/container-lander.md); draw loaded, unloaded and hoisting configurations; check belly clearance, legs, centre of mass, flight locks, engine placement and plume/ejecta protection.
+- [ ] **D05 — Lunar outpost:** develop the [basic design](docs/designs/lunar-outpost.md); draw the starter habitat, separate EVA airlock, included rover/carrier and an expanded configuration using Earth-built modules; allocate receiving positions, supports, access and utilities.
+- [ ] **D06 — Included rover:** develop the [basic design](docs/designs/lunar-rover.md); define chassis, seated crew clearance, packed envelope, batteries, tools, restraints and unloading method; establish excursion and rescue/return limits.
 - [ ] **D07 — Check habitation and emergencies:** establish usable occupied volume, supported crew/visitor numbers, stowage, circulation, evacuation and contingency support across the station, ship, lander and outpost.
 - [ ] **D08 — Review the concept as a system:** reconcile drawings, budgets, routes and payload compatibility; record accepted engineering liberties and remaining uncertainty.
 
@@ -51,6 +53,7 @@ All numerical study cases remain illustrative until adopted. Checking off a task
 - [ ] **B04 — Check reproduction:** prepare one-colour/reversed versions and test small markings, clear space and minimum sizes.
 - [ ] **B05 — Write the visual design guide:** define silhouettes, detail density, predominantly white finishes, functional colour coding, organisation markings and crew suits.
 - [ ] **B06 — Name the remaining assets:** product naming is complete: Wren (utility tug), Heron (lunar container lander), Haven (lunar outpost playset) and Scout (included rover) are accepted in [DEC-008](docs/decision-log.md#dec-008--keep-wren-heron-haven-and-scout) and the [naming roster](docs/wave-1-vehicles.md#naming-roster). Character/organisation naming remains open.
+- [ ] **B07 — Design identity of containers:** define the shared frame silhouette, panel and pressure-vessel treatment, visible locks, hatch and handling-point language, EVA handhold details, markings and functional colours. Show how pressure modules, open equipment frames, rover/drone carriers, tank carriers, the airlock and connector remain recognisably related and distinguishable at 1:72. Coordinate with B05 and the interface standard F02.
 
 The toyline name **Crossroads 2081**, station name **Crossroads**, ship name **Kestrel** and selection of **logo C** are already settled.
 
@@ -64,6 +67,7 @@ The toyline name **Crossroads 2081**, station name **Crossroads**, ship name **K
 - [ ] **F06 — Start the prototype verification log:** record versions, photographs, observations, failures and resulting design changes.
 - [ ] **F07 — Write the setting/organisation guide:** define the Mars-preparation project, operating geography, civilian organisations, industry scale and background support vehicles.
 - [ ] **F08 — Add a glossary and source register:** preserve canonical terms and trace technical assumptions to dated primary references.
+- [ ] **F09 — Define compact Markdown schematics:** formalise the agreed component IDs, reference axes, named faces and typed connections for container assemblies and ship schematics. Include dimensions, positions/orientations when needed, deployed/stowed states and explicit unknowns; distinguish structural links from crew passages and utilities. Add worked examples to reduce repeated prose.
 
 These documents capture the outputs of the design tasks above; they are not separate reasons to repeat the same analysis.
 

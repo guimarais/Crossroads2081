@@ -145,3 +145,14 @@ The creator accepted all four proposed names:
 The [Wave 1 naming roster](wave-1-vehicles.md#naming-roster) records the rationale for each name. Crossroads 2081 remains the toyline name, Crossroads the station and Kestrel the cargo ship.
 
 Haven includes Scout; there are still five headline entries and six physical designs. This naming decision does not change roles, capabilities, engineering assumptions or carrying relationships. Character and organisation names remain open.
+
+## DEC-009 — Separate EVA airlock and expanded starter outpost
+
+**Date:** 30 November 2026
+**Status:** accepted working direction.
+
+The starter lunar outpost includes a compact habitat container, a separate EVA airlock container accommodating two suited people, and the rover with its carrier. This supersedes the single-pressure-module starting arrangement in DEC-001. Interior fit and overall footprint remain to be checked within the provisional 4 × 3 × 3 m container envelope.
+
+Ordinary habitable containers use end pressure hatches by default; selected designs may also have side hatches. A dedicated connector container has four horizontal pressure ports: two ends and two opposing vertical long sides. Intermodule connections use independently closable hatches and short sealed couplings, alongside structural locks and appropriate utilities. Surface access uses a deployable platform and steps with adjustable supports, stowed within the transport envelope.
+
+The [working design index](designs/index.md) records the shared design baseline and links separate documents for all six physical designs. These documents begin basic layout development; their creation does not complete D01–D06. NASA precedents supporting the pressure-port policy are recorded in the [interface research](../research/container-pressure-interfaces.md).

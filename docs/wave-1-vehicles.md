@@ -209,13 +209,13 @@ The outpost replaces the standalone rover as a Wave 1 headline entry. Its playse
 
 ### Accepted starting concept
 
-- A compact surface base built around **one delivered standard pressure module**.
+- A compact surface base with **a habitat container and a separate EVA airlock container**, the latter accommodating two suited people subject to layout checks.
 - A two-person short-stay role; exact endurance and maximum emergency occupancy are not set.
-- The rover included with the playset.
+- The rover and its carrier included with the playset.
 - Expansion through additional Earth-built container modules delivered by the lunar lander.
 - Compatibility with the line's structural, handling and appropriate service interfaces.
 
-The initial pressure module's combined living/work functions and internal layout still need design. No fixed overall playset dimensions or complete accessory inventory are approved.
+The habitat's combined living/work functions and the airlock's internal layout still need design. Deployable access steps/platform reach the surface; independently closable hatches and short sealed couplings connect pressure modules. No fixed overall playset dimensions or complete accessory inventory are approved. Develop the layout in the [outpost working design](designs/lunar-outpost.md).
 
 ### Proposed implementation
 

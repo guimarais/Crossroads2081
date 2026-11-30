@@ -14,6 +14,7 @@ For the prioritised action checklist, see [outstanding tasks](TASKS.md).
 |---|---|
 | [Project brief and decision record](docs/project-brief.md) | Audience, purpose, setting, agreed working requirements, the status of decisions and important changes of direction. |
 | [Wave 1 vehicles and playsets](docs/wave-1-vehicles.md) | The five headline entries and included rover: jobs, crew, modules, carrying relationships and unresolved details. |
+| [Vehicle and base working designs](docs/designs/index.md) | A separate working document for each of the six physical designs, with current requirements, layout work and open decisions. |
 | [Physics and engineering rationale](docs/physics-and-engineering.md) | Extensive physical reasoning, NASA references, equations, worked examples, engineering assumptions and acceptable toy liberties. |
 | [Missing design points](docs/open-design-points.md) | Prioritised decisions and calculations still needed, with the information required to close each one. |
 | [Documentation roadmap](docs/documentation-roadmap.md) | Other documents and drawings needed to move from this concept record to a reviewable design and eventually a product. |
@@ -36,7 +37,7 @@ The two confirmed carrying relationships are **Kestrel → Wren utility tug** an
 
 Crossroads 2081 names the toyline; Crossroads names its LEO station. All six names in the [Wave 1 naming roster](docs/wave-1-vehicles.md#naming-roster) are accepted. The selection of Wren, Heron, Haven and Scout is recorded in [DEC-008](docs/decision-log.md#dec-008--keep-wren-heron-haven-and-scout).
 
-The lunar outpost expands with Earth-built container modules: Earth launch → orbital logistics/LEO yard as required → cargo ship → lunar orbit → container lander → outpost. The lander delivers and positions the modules; local assembly joins them into usable surface infrastructure. The simple outpost is distinct from the larger mining and propellant industry in the background.
+The lunar outpost starts with a habitat container, a separate two-person EVA airlock container, and its rover with carrier. It expands with Earth-built container modules: Earth launch → orbital logistics/LEO yard as required → cargo ship → lunar orbit → container lander → outpost. The lander delivers and positions the modules; local assembly joins them into usable surface infrastructure. The simple outpost is distinct from the larger mining and propellant industry in the background.
 
 There is **no lunar orbital base**. The proposed handoff is direct rendezvous between the cargo ship and lander. The lunar playset includes a simple surface container-transport function; a low trolley and manual winch are the current mechanism proposal.
 

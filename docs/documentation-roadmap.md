@@ -9,6 +9,7 @@
 | [README](../README.md) | Entry point and reading order | Anyone new to the project. |
 | [Project brief](project-brief.md) | Captures intent, accepted working decisions, status and important changes of direction | Creator, designer, writer or collaborator. |
 | [Wave 1 descriptions](wave-1-vehicles.md) | Captures five headline entries and the included rover, carrying relationships and accepted feature targets | Product/vehicle designers and illustrators. |
+| [Vehicle and base working designs](designs/index.md) | Six separate working documents seeded with requirements, layout work and open decisions; basic designs remain unfinished | Designers developing each vehicle and base/habitat. |
 | [Physics and engineering](physics-and-engineering.md) | Extensive rationale with evidence, calculations and unresolved limits | Anyone evaluating plausibility or making design tradeoffs. |
 | [Missing design points](open-design-points.md) | Prioritised open work, dependencies and phase-completion criteria | Whoever coordinates the next design stage. |
 | [Decision/change log](decision-log.md) | Records changes after the initial baseline, starting with the outpost/rover arrangement | Anyone maintaining the current design record. |
@@ -54,7 +55,8 @@ The carrier and lander need worked mission sequences, not just isolated engine p
 
 ### D. Dimensioned vehicle layouts
 
-**Suggested files:** docs/layouts/index.md and an organised set of drawing assets  
+**Current working documents:** [docs/designs/index.md](designs/index.md) links one document for each of the six physical designs. Develop basic silhouettes, major component arrangements, crew/payload layouts, interfaces and core activities there.
+**Drawing assets to organise:** docs/layouts/index.md and an organised set of drawing assets
 **Priority:** first.
 
 Provide side, front and top views at the common scale. Show crew, pressure vessels, cargo, tanks, engine/shield regions, radiators, arrays, deployed/stowed positions and handling paths.
@@ -102,6 +104,7 @@ Use one home for each kind of information:
 
 - **Intent and accepted scope:** project brief.
 - **Current vehicle behaviour and configuration:** vehicle descriptions.
+- **Basic design development and layout decisions:** individual vehicle/base working documents.
 - **Physical reasoning and evidence:** physics document and source register.
 - **Actual numbers and geometry:** budgets, interface standard and drawings.
 - **Task completion:** [TASKS.md](../TASKS.md); detailed unresolved questions and dependencies remain in the open-design-points list.

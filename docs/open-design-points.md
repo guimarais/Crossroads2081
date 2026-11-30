@@ -74,11 +74,11 @@ All choices can be revised. In particular:
 
 ### P0-06. Lunar outpost starting configuration and expansion
 
-**Accepted:** a compact two-person short-stay outpost built around one standard pressure module; the rover is included; expansion modules are manufactured on Earth and delivered through the orbital transport network and lunar lander.
+**Accepted:** a compact two-person short-stay outpost with a habitat container, a separate two-suited-person EVA airlock container, and the included rover with carrier; expansion modules are manufactured on Earth and delivered through the orbital transport network and lunar lander.
 
-**Missing:** initial footprint, exact stay duration, interior functions, ingress/airlock, power source, life support, thermal/radiation provisions, surface supports, module alignment/connection geometry and the equipment needed for a complete standalone playset.
+**Missing:** initial footprint, exact stay duration, interior functions, detailed ingress/airlock layout, power source, life support, thermal/radiation provisions, surface supports, module alignment/connection geometry and the equipment needed for a complete standalone playset. Develop these in the [outpost working design](designs/lunar-outpost.md).
 
-**Why it matters:** one container envelope must accommodate useful occupied space and equipment. Surface gravity requires supports; lunar surface power and thermal conditions differ from the orbital base. Each added module must meet the lander's mass/centre-of-mass limits.
+**Why it matters:** each pressure container must accommodate its assigned functions within the provisional envelope. Surface gravity requires supports; lunar surface power and thermal conditions differ from the orbital base. Each added module must meet the lander's mass/centre-of-mass limits.
 
 **Next output:** a minimum outpost layout with its included rover, a delivery/installation sequence and an expanded layout using additional Earth-built modules. Identify which services the starter unit supplies and which additions are self-contained. Keep the landing/unloading position separate from occupied modules in the fictional operating plan.
 
