@@ -20,15 +20,36 @@ All choices can be revised. In particular:
 - The outpost includes simple ground container handling. A low trolley and manual winch are proposed; their engineering details are open.
 - The audit's numerical cases are examples, not product specifications.
 
-## 2. Priority 0 — settle before freezing silhouettes and load-bearing interfaces
+## Design process — toy-first gates (30 November 2026)
 
-### P0-01. Reference missions and operating orbits
+The aim is a fun, modular toyline with vehicles that could hypothetically work. Work in short cycles: define a provisional container and load case, sketch the joined toys, check the most consequential physical constraints, prototype the play, and revise. Fictional masses and physical toy weights are separate. Keep assumptions visible rather than waiting for complete flight engineering.
+
+### Minimal Viable Designs
+
+- **P0-01 reviewed and complete for Minimal Viable Designs.** The [mission architecture](mission-architecture.md) supplies roles, carrying relationships and representative operations. Use a provisional direct rendezvous and surface-refuelling arrangement for layouts. Exact orbits and dates are not a gate for sketches or prototypes. Reopen an assumption if a basic sizing check makes it untenable.
+- **Container first (P0-02):** retain the provisional 4 × 3 × 3 m envelope as a starting point, not a proven final size. Compare intended contents and plausible gross masses, including the container, with Heron's delivery, pickup and repeated-flight cases. Select provisional figures and centre-of-mass/handling assumptions sufficient to draw and compare alternatives. Verify toy-scale size, accessible mechanisms and physical toy weight separately.
+- **Heron and Kestrel together (P0-05/P0-03):** make rough layouts and an order-of-magnitude mass and propellant check for repeated lunar ascents and descents, with explicit surface refuelling and reserves. Define the load rating as a working target, not a certified capability. Check the assembled lander's flight layout as well as the disassembled package.
+- **Containerised Heron:** design Heron so its components fit into multiple standard containers for shipment by Kestrel and assembly in lunar orbit before first use. Draw a plausible assembly sequence, interfaces and handling tools; count containers and Kestrel trips given its four provisional cargo positions. Assess whether several Herons can be transported across multiple missions without assuming an unproven capacity. Treat loose components, container packing, assembly access, fuel and commissioning as explicit open design checks.
+- **Play and prototype:** demonstrate positive locks, loading, unloading, assembly, Heron's hoist and stability, figure access, Scout deployment and standalone core play using simple mock-ups. Establish a first-wave contents and compatibility matrix. Iterate container and vehicle dimensions as a system.
+- **Minimal supporting assumptions:** identify a plausible power and habitat concept, crew access, reactor operating boundary and landing separation to the extent they affect visible layouts or safe fictional interactions. Mark unresolved choices and revisit those that would change an interface or silhouette materially.
+
+### Future Design Refinements
+
+Detailed orbit and site selection; complete trajectory and launch-window analysis; propulsion down-selection and full mass, thermal and shielding margins; nuclear servicing and reactor separation studies; detailed refuelling logistics, emergency response timing and site-specific radiation/ejecta analysis; life-support sizing, industrial throughput, manufacturing tolerances and production certification. Pull any refinement forward if a concrete design or prototype depends on it.
+
+The legacy priority IDs below remain traceable: they are **not** all prerequisites for beginning design. Their required outputs should be read through the two gates above.
+
+## 2. Existing priority 0 points — apply the toy-first gates
+
+### P0-01. Reference missions and operating orbits — reviewed for Minimal Viable Designs
+
+**Confirmed direction (30 November 2026):** Normally continuous two-person Haven occupation with 28-day rotations and temporary vacancy allowed for field excursions, surface handover, a seven-day four-person emergency target, and 2–5-day Earth-orbit-to-lunar-orbit transit target. See the [mission architecture](mission-architecture.md). Unattended operations during excursions need analysis. These targets do not establish feasibility.
 
 **Missing:** exact Earth-side berth and lunar rendezvous orbit; lunar operating sites; transfer durations; lander parking/loiter endurance; refuelling and direct-transfer sequences; normal delivery/return loads; expected crew stays. There is no lunar orbital base to supply missing storage, accommodation or transfer capability.
 
 **Why it matters:** these set propulsion demand, tankage, accommodation and the lander's load capability. A lunar-orbit label is insufficient: low lunar orbit and a halo orbit imply different surface-transfer requirements.
 
-**Next output:** a short mission architecture with a route diagram and two or three worked missions. Include an ordinary direct ship-to-lander delivery, a return/pickup and a local assistance task. Document Earth launch, surface production and any background bulk tanker functions. A permanent lunar orbital depot is not a default assumption.
+**Next output:** the existing mission architecture supplies the minimum mission basis; refine its route diagram and worked missions when needed for design. Include an ordinary direct ship-to-lander delivery, a return/pickup and a local assistance task. Document Earth launch, surface production and any background bulk tanker functions. A permanent lunar orbital depot is not a default assumption.
 
 **Decision versus analysis:** the creator chooses desired mission character and acceptable duration; analysis establishes the propulsion consequences.
 
@@ -50,7 +71,7 @@ All choices can be revised. In particular:
 
 **Next output:** compare complete hydrogen-NTP and ammonia-NTP configurations using the same reference mission and load. Retain NEP as a separately identified mission alternative if longer low-thrust transfers are acceptable. Include engine, tank, power-conversion and radiator changes rather than comparing liquids alone.
 
-**Acceptance test at concept level:** a labelled layout and internally consistent order-of-magnitude budget, with room for two containers, the tug, crew, shield, propellant and handling clearance.
+**Acceptance test at concept level:** a labelled layout and internally consistent order-of-magnitude budget, with room for four provisional container positions, the tug, crew, shield, propellant and handling clearance.
 
 ### P0-04. Nuclear transport operations near the LEO base
 
@@ -141,14 +162,12 @@ Exact surface-reactor internals are lower priority than the facility's required 
 
 ## 5. Recommended order of work
 
-1. Write the reference missions and background infrastructure assumptions.
-2. Define intended container loads and compare plausible mass limits.
-3. Converge rough carrier/lander mass budgets and tank envelopes.
-4. Resolve the LEO nuclear operating arrangement sufficiently to draw docking and service geometry.
-5. Draw dimensioned orthographic layouts for all six physical designs, including the outpost and its included rover, showing occupied and stowed configurations.
-6. Specify the interface families and a first-wave parts inventory.
-7. Build simple size/access/mechanism mock-ups. Revise the dimensions before investing in detailed styling.
-8. Write product and visual specifications once those checks support them.
+1. Establish provisional container contents, dimensions, gross-mass cases and handling interfaces.
+2. Co-design Heron and Kestrel around delivery, repeated flights, containerised lander assembly and the four provisional cargo positions.
+3. Sketch the joined system and run only the rough feasibility checks that affect size and interfaces.
+4. Prototype locks, handling, assembly, access and the core play activities; revise dimensions.
+5. Develop the remaining vehicle and outpost layouts and the first-wave contents/compatibility plan.
+6. Refine mission physics and production details as the designs require.
 
 Some work can proceed together: a cardboard or simple printed size model may expose a bad access assumption before a calculation does. The important boundary is to keep an attractive sketch from silently becoming proof of a mission budget.
 

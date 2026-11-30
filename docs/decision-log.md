@@ -156,3 +156,15 @@ The starter lunar outpost includes a compact habitat container, a separate EVA a
 Ordinary habitable containers use end pressure hatches by default; selected designs may also have side hatches. A dedicated connector container has four horizontal pressure ports: two ends and two opposing vertical long sides. Intermodule connections use independently closable hatches and short sealed couplings, alongside structural locks and appropriate utilities. Surface access uses a deployable platform and steps with adjustable supports, stowed within the transport envelope.
 
 The [working design index](designs/index.md) records the shared design baseline and links separate documents for all six physical designs. These documents begin basic layout development; their creation does not complete D01–D06. NASA precedents supporting the pressure-port policy are recorded in the [interface research](../research/container-pressure-interfaces.md).
+
+## DEC-010 — Confirm lunar mission direction
+
+**Date:** 30 November 2026. The creator confirmed the mission direction in the [mission architecture](mission-architecture.md): continuously occupied two-person Haven, 28-day rotations with surface handover, four-person seven-day emergency target, 2–5-day Earth-orbit-to-lunar-orbit transit target, dedicated reactor and backup, sheltered starter habitat and regolith-covered expansions. Heron transports Scout for distant science, and background fleet and industry support regular and emergency operations. These are design targets, not validated ratings. The creator subsequently accepted temporary vacancy during two-person field excursions. Define unattended operations and complete orbit, mass, power, site and response analysis.
+
+## DEC-011 — Make modular toy design the primary gate
+
+**Date:** 30 November 2026. The creator directs work toward Minimal Viable Designs and Future Design Refinements: develop fun modular toys with hypothetically workable vehicles, deferring detailed physics when it does not block a design. Prioritise container dimensions and mass together with Heron's reusable lunar flight and handling. Heron disassembles into multiple standard containers for Kestrel transport and lunar-orbit assembly; multiple Herons can be transported across various missions. Container count, trip count, layout and feasibility remain open. The creator confirmed this is Heron, the lander; Wren remains the utility tug. See [design gates](open-design-points.md#design-process--toy-first-gates-30-november-2026).
+
+## DEC-012 — Four Kestrel container positions and mission gate review
+
+**Date:** 30 November 2026. Kestrel provisionally targets four standard container positions and its separate Wren berth, replacing the prior two-position target. Test packing, handling, crew accommodation, occupied-module access, tankage, propulsion, mass and the existing size target. The number of containers and trips for a disassembled Heron remains open. P0-01 is reviewed and complete for Minimal Viable Designs; detailed mission physics remains future refinement.
