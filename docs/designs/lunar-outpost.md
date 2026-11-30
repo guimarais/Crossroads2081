@@ -34,3 +34,7 @@ Stay duration, habitat interior, airlock port arrangement, power, thermal/radiat
 Check the habitat and airlock interiors within the provisional envelope, then compare starter footprints and an expansion layout. Coordinate M08, P03, P09 and D06 in [TASKS.md](../../TASKS.md).
 
 Sources: [Wave 1 description](../wave-1-vehicles.md#6-haven--lunar-outpost-playset-including-scout-rover), [shared baseline](index.md), [NASA pressure-interface research](../../research/container-pressure-interfaces.md).
+
+## Confirmed mission direction (30 November 2026)
+
+Haven is normally occupied by two people with approximately 28-day rotations and a surface handover; temporary vacancy during two-person field excursions is accepted. Assess temporary four-person support for seven days after a disruption, beyond normal handover consumption. A dedicated remote reactor and independent essential-load backup require design. The starter occupies a sheltered surface location with engineered radiation protection; future Earth-built modules are installed in excavations and covered with regolith using background construction equipment. The initial compact layout, shielding, life support and power have not been shown to meet these requirements. Remote monitoring, unattended operation and safe return during excursions require analysis; see the [mission architecture](../mission-architecture.md).

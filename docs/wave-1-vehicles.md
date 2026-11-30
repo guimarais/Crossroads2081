@@ -24,7 +24,7 @@ The creator accepted Wren, Heron, Haven and Scout on 29 November 2026; see [DEC-
 | Headline entry | Main job | Crew capacity target | Modular relationship |
 |---|---|---:|---|
 | Crossroads — orbital assembly station | Assemble, inspect and service delivered spacecraft hardware in LEO | 4 resident crew | Receives functional modules and visiting vehicles; provides assembly and handling positions. |
-| Kestrel — Earth–Moon cargo ship | Reusable orbital transport of modules, supplies and smaller craft | 2 normal operating crew | Two external standard containers, plus a separate utility-tug berth; at least one occupied pressure-module connection. |
+| Kestrel — Earth–Moon cargo ship | Reusable orbital transport of modules, supplies and smaller craft | 2 normal operating crew | Four provisional external standard container positions, plus a separate utility-tug berth; at least one occupied pressure-module connection. |
 | Wren — utility tug | Local module positioning, inspection, servicing and assistance | 1 crew position | Travels aboard the cargo ship; uses small interchangeable equipment. |
 | Heron — lunar container lander | Transfer crew and one modular load between lunar orbit and the surface | 2 crew | Lowers and lifts one container with its own mechanism; delivers the rover's carrier. |
 | Haven — lunar outpost playset, including Scout rover | Short surface stays, science, servicing and a destination for delivered modules | 2 outpost occupants; included rover seats 2 suited crew | Starts around a standard pressure module; grows with Earth-built modules. Its rover remains container-transportable. |
@@ -36,7 +36,7 @@ The confirmed carrying chains are:
 - Cargo ship → utility tug.
 - Lander → equipment container → rover.
 
-The cargo ship transporting the complete lander has not been selected or demonstrated. The lander normally remains in the lunar operating area.
+Kestrel transports Heron disassembled in multiple standard containers for assembly in lunar orbit; the container count and required trips remain open. Carrying a fully assembled lander has not been demonstrated. Heron normally remains in the lunar operating area after assembly.
 
 There is no lunar orbital base. The working proposal is direct rendezvous between the visiting cargo ship and lander, with compatible crew/cargo transfer arrangements. The exact docking and handling geometry is still to be designed.
 
@@ -97,10 +97,10 @@ It is a space-only vehicle. Earth ascent, atmospheric entry and landing are not 
 - Toy width target: approximately **20–22 cm**, representing **14.4–15.84 m**.
 - Two normal operating crew, an accessible cockpit and compact living accommodation.
 - Provision for automated cargo runs.
-- Two visible, accessible external full-size container berths on a structural frame.
+- Four provisional visible, accessible external full-size container berths on a structural frame, subject to layout and mass checks.
 - A **separate** berth for the one-person utility tug.
 - Crew accommodation forward and propulsion aft.
-- Substantial integrated main-propellant tankage, separate from the two cargo positions.
+- Substantial integrated main-propellant tankage, separate from the four provisional cargo positions.
 - At least one container position able to support an occupied pressurised module through a crew passage.
 
 These are overall concept targets. Height, deployed appendage clearances and a dimensioned layout remain open.
@@ -115,7 +115,7 @@ Chemical thrusters handle suitable precise manoeuvres. Their propellant and capa
 
 ### Collector activities
 
-Transfer crew between the cabin and a connected mission module; exchange two standard loads; deploy and recover the tug; deliver new base equipment; support science, servicing, recovery and local assistance.
+Transfer crew between the cabin and a connected mission module; exchange standard loads; deploy and recover the tug; deliver new base equipment; support science, servicing, recovery and local assistance.
 
 An occupied laboratory or accommodation module should visibly change what the ship can do. Its usable duration and extra-person life-support capacity still need definition.
 
@@ -133,7 +133,7 @@ Refuelling exists at both ends in the setting. The lunar end does not require a 
 
 A small chemical-propelled working craft used around the base and visiting spacecraft. It gives the collector a frequently handled vehicle for module placement, inspection, local repairs and assistance.
 
-It has one crew position and travels in its dedicated cargo-ship berth. It does not consume either of the ship's two standard cargo positions.
+It has one crew position and travels in its dedicated cargo-ship berth. It does not consume any of the ship's four provisional standard cargo positions.
 
 ### Capabilities and equipment
 

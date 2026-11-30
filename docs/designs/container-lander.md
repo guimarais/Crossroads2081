@@ -32,3 +32,7 @@ Orbit, parking/refuelling policy, propellant, tanks, dry mass, delivery/pickup r
 Develop a lifting layout around the standard envelope alongside a reference descent/ascent mass sequence. Coordinate M05–M06 and P03 in [TASKS.md](../../TASKS.md).
 
 Sources: [Wave 1 description](../wave-1-vehicles.md#5-heron--lunar-container-lander), [shared baseline](index.md).
+
+## Containerised transport and toy-first design (30 November 2026)
+
+Heron is reusable for multiple lunar flights and can be disassembled into parts packed in multiple standard containers for Kestrel transport and lunar-orbit assembly before its first mission. Draw the assembled lander and packed components, define assembly/locking and handling, count containers and trips against Kestrel's four provisional positions, and check how the concept supports shipment of multiple Herons over multiple missions. Keep count, packaging and cargo mass provisional until layouts and flight estimates support them. Prototype the play sequence and positive connections. Compare delivery and pickup with refuelling and a rough repeated-flight mass budget; detailed mission physics can follow.
