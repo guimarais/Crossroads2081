@@ -60,3 +60,13 @@ This image is an investor-facing visual concept, not an engineering drawing or v
 The [workshop concept render](workshop-container-concept.png) applies the same 4 × 3 × 3 m frame, end hatches, removable roof and side panels. Its tool storage, repair bench, compact fabricator and sample-analysis station are grouped along one interior long wall; the opposite side is left clear. See the [render prompt](workshop-concept-prompt.txt).
 
 This is a visual toy concept; the illustrated geometry and equipment fit are not engineering-validated.
+
+## Connection container concept
+
+The [connection container render](connection-container-concept.png) shows the shared 4 × 3 × 3 m envelope with four figure-passable hatches (including both small ends), a special outer docking frame and collars, and a clear central crossing. The Tiangong-inspired experiment cabinet and storage remain clear of the second end hatch approach. The second view places the connector between the habitat and workshop. The [render prompt](connection-concept-prompt.txt) records the concept brief.
+
+This visual concept does not validate the proposed docking structure, clearances or interface loads.
+
+## Frame-only container concept
+
+The [frame-only render](frame-only-container-concept.png) presents an empty reusable 4 × 3 × 3 m cage with the shared corner nodes and open perimeter rails. The top and center of the base are left open, with no grapple or interior cross-rails. The [render prompt](frame-only-concept-prompt.txt) records the design brief. It is a visual concept, not a validated load-rated structure.
