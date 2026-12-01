@@ -41,6 +41,12 @@ Images were made with the **built-in image_gen tool**, using that board as the i
 - [B — Smooth shell](b-smooth-shell.png)
 - [C — End collars](c-end-collars.png)
 
+## Habitat container concept
+
+The initial [habitat concept render](habitat-container-concept.png) applies the open-frame language to a 4 × 3 × 3 m, 1:72 habitat toy. It shows a removable roof and side panels, figure-passable end hatch, two elongated stacked berths, small windows, and a Tiangong-inspired work zone. The Tiangong references inform the zoning and modular equipment cabinets; the four-bunk arrangement and toy interfaces are project choices. See the [render prompt](habitat-concept-prompt.txt).
+
+This image is an investor-facing visual concept, not an engineering drawing or validated dimensional model. The latest render shows two stacked 2 × 1 m berths (about 27.8 × 13.9 mm each at 1:72), one per locker, without straps. The illustrated geometry and fit should be treated as approximate.
+
 ## Review check
 
 The new A image was visually inspected. The original A, B and C renders remain available as reference material. The viewer defaults to A and retains the A/B/C comparison controls. This concept image communicates the requested 4:3:3 proportion but does not establish dimensional compliance; no automated test suite was added to this throwaway artifact.
