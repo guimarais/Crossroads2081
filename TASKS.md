@@ -21,6 +21,8 @@ All numerical study cases remain illustrative until adopted. Checking off a task
 - [ ] **M05 — Define the lander's flight cycle:** select chemical propellant, parking location, refuelling pattern, dry-mass allowance and descent/ascent reserves; calculate useful delivery and pickup ratings.
 - [ ] **M06 — Design direct orbital handoff:** draw Kestrel/lander rendezvous, crew transfer, container alignment, grapple/handling and separation. Size any temporary waiting capability without a lunar orbital base.
 - [ ] **M07 — Size background propellant support:** document surface production, electrical power, storage, bulk delivery and direct tanker/customer transfer assumptions. Establish what the small lander can actually supply.
+
+  First-wave baseline: Earth-supplied fuel via Kestrel, with Heron as the first surface-delivery candidate; lunar ice production is a later iteration. See the [logistics study](docs/designs/heron-logistics-study.md).
 - [ ] **M08 — Define the outpost's minimum operating case:** choose stay duration, power, life support, airlock layout, thermal/radiation provisions and stable surface support for the two-person starter habitat and separate two-person EVA airlock.
 
 **Suggested starting sequence:** M02 ↔ D04 ↔ D02 ↔ P01/P06/P07, using M01 as a working mission basis and targeted M05 estimates. Iterate layouts and prototypes before detailed physics closure.

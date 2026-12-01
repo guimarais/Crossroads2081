@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1500" viewBox="0 0 1800 1500">
+<defs>
+ <style>
+ .bg{fill:#f4f6f5}.paper{fill:#fff;stroke:#dbe3e4;stroke-width:2}.ink{fill:#18333e;font-family:Arial,sans-serif}.muted{fill:#627a82;font-family:Arial,sans-serif}.head{font-size:38px;font-weight:700;letter-spacing:1px}.sub{font-size:18px}.title{font-size:22px;font-weight:700}.small{font-size:16px}.tiny{font-size:14px}.accent{fill:#e07839}.blue{fill:#90ccd2}.structure{fill:#e9eeee;stroke:#304d57;stroke-width:4;stroke-linejoin:round}.tank{fill:#eef7f7;stroke:#638a91;stroke-width:4}.window{fill:#235c6c;stroke:#304d57;stroke-width:3}.payload{fill:#f9fbfa;stroke:#304d57;stroke-width:4}.edge{fill:none;stroke:#304d57;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}.thin{fill:none;stroke:#8da2a8;stroke-width:2}.dash{fill:none;stroke:#8da2a8;stroke-width:2;stroke-dasharray:6 6}.dim{fill:none;stroke:#e07839;stroke-width:2;marker-start:url(#arrow);marker-end:url(#arrow)}.label{fill:#e07839;font-family:Arial,sans-serif;font-size:16px;font-weight:700}.section{fill:#eef3f2;stroke:#dbe3e4;stroke-width:2}
+ </style>
+ <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#e07839"/></marker>
+ <g id="landercore">
+   <!-- Main load-bearing frame and landing gear; baseline y=348 -->
+   <path d="M126 158 L89 304 L54 345 M310 158 L347 304 L382 345" class="edge"/>
+   <path d="M53 348H100 M335 348H383" class="edge"/>
+   <path d="M117 149H319V173H117Z" class="structure"/>
+   <path d="M121 167L121 281 M315 167L315 281" class="edge"/>
+   <path d="M109 188H327" class="thin"/>
+   <!-- Tank modules: visual identifiers only -->
+   <rect x="72" y="138" width="51" height="143" rx="25" class="tank"/>
+   <rect x="313" y="138" width="51" height="143" rx="25" class="tank"/>
+   <path d="M77 186H118 M318 186H359" class="thin"/>
+   <path d="M80 270L71 293H124L115 270 M321 270L312 293H365L356 270" class="structure"/>
+   <!-- Centre cabin -->
+   <path d="M158 77 Q162 57 178 56 H258 Q274 57 278 77 L285 133 H151Z" class="structure"/>
+   <path d="M168 78Q170 70 180 70H205V99H165Z M225 70H255Q266 70 268 78L271 99H225Z" class="window"/>
+   <path d="M211 70V105 M150 119H286" class="edge"/>
+   <rect x="205" y="44" width="26" height="12" rx="3" class="structure"/>
+   <path d="M207 148V177 M228 148V177" class="thin"/>
+   <rect x="186" y="132" width="64" height="18" rx="4" class="structure"/>
+   <circle cx="218" cy="141" r="5" class="accent"/>
+ </g>
+ <g id="container">
+   <rect x="138" y="190" width="160" height="120" rx="4" class="payload"/>
+   <path d="M148 200H288V300H148Z M162 202V298 M274 202V298" class="thin"/>
+   <path d="M148 216H288 M148 284H288" class="thin"/>
+   <rect x="151" y="202" width="24" height="8" class="accent"/>
+   <circle cx="218" cy="250" r="15" class="blue"/><path d="M210 250h16 M218 242v16" class="thin"/>
+ </g>
+</defs>
+<rect class="bg" width="1800" height="1500"/>
+<rect x="48" y="38" width="1704" height="1424" rx="12" class="paper"/>
+<rect x="48" y="38" width="15" height="1424" fill="#e07839"/>
+<text x="92" y="103" class="ink head">HERON  /  LUNAR CONTAINER LANDER</text>
+<text x="94" y="137" class="muted sub">CONCEPT 01  ·  1:72 TOY STUDY  ·  3 t GROSS REFERENCE LOAD  ·  30 NOVEMBER 2026</text>
+<rect x="1445" y="70" width="250" height="46" rx="23" fill="#e3eff0"/>
+<text x="1470" y="99" class="ink small" font-weight="700">DESIGN NOT VALIDATED</text>
+<path d="M94 162H1704" class="thin"/>
+<!-- State elevations -->
+<text x="96" y="207" class="ink title">01  /  FLIGHT LOCKED</text>
+<text x="648" y="207" class="ink title">02  /  HOISTING TO TROLLEY</text>
+<text x="1202" y="207" class="ink title">03  /  UNLOADED</text>
+<g transform="translate(95 230)">
+ <use href="#landercore"/><use href="#container"/>
+ <rect x="133" y="185" width="18" height="10" class="accent"/><rect x="285" y="185" width="18" height="10" class="accent"/>
+ <path d="M54 364V396 M382 364V396 M54 385H382" class="thin"/><path d="M54 385H382" class="dim"/>
+ <text x="166" y="412" class="label">8.4 m / 117 mm</text>
+ <path d="M22 44V348" class="dim"/><text x="-38" y="206" class="label" transform="rotate(-90 -38 206)">7.6 m / 106 mm</text>
+ <text x="98" y="441" class="muted small">Outboard engine and tank modules</text>
+</g>
+<g transform="translate(647 230)">
+ <use href="#landercore"/>
+ <path d="M208 150V246 M228 150V246" class="edge"/>
+ <g transform="translate(0 56)"><use href="#container"/></g>
+ <path d="M127 370H309V384H127Z M145 385a8 8 0 1 0 16 0 M274 385a8 8 0 1 0 16 0" class="structure"/>
+ <text x="102" y="441" class="muted small">Cable travel, trolley and clearance to verify</text>
+</g>
+<g transform="translate(1199 230)">
+ <use href="#landercore"/>
+ <path d="M138 190H298V310H138Z" class="dash"/>
+ <path d="M218 173V192" class="thin"/>
+ <path d="M403 173V348" class="dim"/><text x="414" y="257" class="label">3.5 m</text><text x="414" y="278" class="label">clear*</text>
+ <text x="90" y="441" class="muted small">Stable without container; verify by mock-up</text>
+</g>
+<path d="M94 707H1704" class="thin"/>
+<!-- Plan -->
+<text x="96" y="752" class="ink title">04  /  PLAN VIEW</text>
+<g transform="translate(110 782)">
+ <rect x="10" y="10" width="340" height="340" rx="3" class="dash"/>
+ <path d="M65 70L15 15 M295 70L345 15 M65 290L15 345 M295 290L345 345" class="edge"/>
+ <circle cx="15" cy="15" r="10" class="structure"/><circle cx="345" cy="15" r="10" class="structure"/><circle cx="15" cy="345" r="10" class="structure"/><circle cx="345" cy="345" r="10" class="structure"/>
+ <rect x="100" y="120" width="160" height="120" class="payload"/>
+ <path d="M110 130H250V230H110Z" class="thin"/><text x="123" y="186" class="muted tiny">4 × 3 m load</text>
+ <rect x="35" y="95" width="48" height="170" rx="24" class="tank"/><rect x="277" y="95" width="48" height="170" rx="24" class="tank"/>
+ <rect x="105" y="38" width="150" height="55" rx="18" class="structure"/><text x="145" y="72" class="muted tiny">CABIN</text>
+ <circle cx="63" cy="286" r="21" class="structure"/><circle cx="297" cy="286" r="21" class="structure"/>
+ <path d="M10 375H350" class="dim"/><text x="92" y="402" class="label">8.4 m / 117 mm footprint</text>
+</g>
+<text x="512" y="800" class="ink title">LAYOUT INTENT</text>
+<text x="512" y="838" class="ink small">• Two-person cabin above the central cargo bay</text>
+<text x="512" y="870" class="ink small">• Segmented cryogenic tanks and outboard engines</text>
+<text x="512" y="902" class="ink small">• Manual toy hoist; independent flight locks</text>
+<text x="512" y="934" class="ink small">• Open frame and four deployed landing legs</text>
+<text x="512" y="982" class="muted small">Plan and elevations are schematic, not fit-checked.</text>
+<text x="512" y="1010" class="muted small">Tank quantity and placement are not resolved.</text>
+<text x="512" y="1052" class="ink small">* 3.5 m target beneath the flight structure.</text>
+<text x="512" y="1080" class="muted small">Hoist hook, trolley height, stroke and uneven ground</text>
+<text x="512" y="1107" class="muted small">reduce usable clearance; geometry must be tested.</text>
+<!-- Four-frame schematics -->
+<text x="1090" y="752" class="ink title">05  /  FOUR SHIPPING FRAMES — ALLOCATION ONLY</text>
+<text x="1090" y="782" class="muted small">Each external envelope: 4 × 3 × 3 m  /  55.6 × 41.7 × 41.7 mm</text>
+<g transform="translate(1090 808)">
+ <rect width="285" height="165" rx="5" class="section"/><path d="M12 12H273V153H12Z" class="dash"/>
+ <rect x="65" y="45" width="155" height="77" rx="38" class="tank"/>
+ <text x="25" y="31" class="ink small" font-weight="700">FRAME 01</text><text x="83" y="90" class="muted small">LH₂ section A</text>
+</g>
+<g transform="translate(1400 808)">
+ <rect width="285" height="165" rx="5" class="section"/><path d="M12 12H273V153H12Z" class="dash"/>
+ <rect x="65" y="45" width="155" height="77" rx="38" class="tank"/>
+ <text x="25" y="31" class="ink small" font-weight="700">FRAME 02</text><text x="83" y="90" class="muted small">LH₂ section B</text>
+</g>
+<g transform="translate(1090 994)">
+ <rect width="285" height="165" rx="5" class="section"/><path d="M12 12H273V153H12Z" class="dash"/>
+ <rect x="42" y="47" width="98" height="60" rx="30" class="tank"/><rect x="148" y="47" width="98" height="60" rx="30" class="tank"/>
+ <text x="25" y="31" class="ink small" font-weight="700">FRAME 03</text><text x="65" y="133" class="muted small">LOX + engines / parts</text>
+</g>
+<g transform="translate(1400 994)">
+ <rect width="285" height="165" rx="5" class="section"/><path d="M12 12H273V153H12Z" class="dash"/>
+ <path d="M55 108V73Q55 48 78 48H137Q155 48 158 73V108Z" class="structure"/>
+ <path d="M170 55L230 115 M190 55L250 115 M178 119H251" class="edge"/>
+ <text x="25" y="31" class="ink small" font-weight="700">FRAME 04</text><text x="48" y="137" class="muted small">Cabin, legs, hoist / parts</text>
+</g>
+<text x="1090" y="1193" class="muted small">Assignment is illustrative only: components, assembly tools,</text>
+<text x="1090" y="1218" class="muted small">insulation and packing have not been shown to fit.</text>
+<path d="M94 1240H1704" class="thin"/>
+<text x="96" y="1284" class="ink title">DESIGN GATES</text>
+<text x="96" y="1320" class="ink small">3 t case: revised dry-mass case needs ~37.5 m³ of liquid onboard before insulation and ullage.</text>
+<text x="96" y="1350" class="ink small">Dry mass, tank capacity, packing, stability, plume separation, reserves and crew access are unverified.</text>
+<text x="96" y="1380" class="ink small">Toy dimensions are scale equivalents, not tested clearances. Fictional clamps are represented by toy magnets.</text>
+<text x="96" y="1422" class="muted tiny">CROSSROADS 2081  /  PROTOTYPE CONCEPT  /  ALL DIMENSIONS PROVISIONAL  /  NOT FOR FABRICATION</text>
+</svg>

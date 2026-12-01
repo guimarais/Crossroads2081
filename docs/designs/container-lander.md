@@ -3,6 +3,10 @@
 **Updated:** 30 November 2026
 **Status:** basic layout and dimensions open. **Task:** D04.
 
+See the [Heron and logistics concept study](heron-logistics-study.md) for a candidate arrangement, provisional load cases, calculations and first-wave Earth-supplied fuel logistics. Its numbers are study assumptions, not ratings.
+
+See also the [H1 prototype](heron-prototype.md), including the requested drawings and four-frame packing proposal. The four-frame limit is a hard design requirement; physical fit and capacity remain unverified.
+
 The lunar lander carries two crew and one standard container between lunar orbit and the surface. Its core activity is lowering and collecting the container using its own lifting mechanism.
 
 ## Current requirements

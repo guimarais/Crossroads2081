@@ -2,6 +2,8 @@
 
 **Baseline:** 29 November 2026. This explains the project's unresolved design questions and gates, not a new set of approved answers. Track actionable completion in [TASKS.md](../TASKS.md).
 
+**Latest container direction (1 December 2026):** The creator has reopened module geometry and the 4 × 3 × 3 m constraint. See the [paused geometry interview and open questions](container-geometry-handoff.md) before applying the older envelope assumptions below.
+
 The line has a coherent purpose and five headline entries, including a lunar outpost supplied with its rover. Six physical designs now need believable masses, layouts and enjoyable physical play. The work should alternate between mission analysis and simple physical layouts; it should not turn into an attempt to certify imaginary spacecraft before testing the play system.
 
 ## 1. Status of the current design
@@ -62,6 +64,8 @@ The legacy priority IDs below remain traceable: they are **not** all prerequisit
 **Next output:** a standard-load table for each first-wave module. Compare ordinary and heavier loads, then choose a justified common compatibility policy. A 2 t or 5 t example must remain labelled as an example until adopted.
 
 **Required cases:** carrier departure/arrival; lander delivery; lander pickup; hoisting while standing; transport of an empty carrier; and any returned cargo.
+
+**Study started:** [Heron, fuel containers and first-wave logistics](designs/heron-logistics-study.md) compares provisional loads and fuel-delivery cycles. Ratings, actual load budgets and interfaces remain open. First-wave propellant is supplied from Earth via Kestrel; lunar ice production is a later iteration.
 
 ### P0-03. Carrier propulsion, mass and packaging
 
