@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+<defs><style>
+.ink{fill:#18333e;font-family:Arial,sans-serif}.sub{fill:#617b82;font-family:Arial,sans-serif}.line{stroke:#38555e;stroke-width:6;stroke-linejoin:round;stroke-linecap:round}.thin{stroke:#66848b;stroke-width:3;stroke-linejoin:round}.white{fill:#f4f8f6}.shade{fill:#d7e5e3}.dark{fill:#b8d2d0}.screen{fill:#266374}.orange{fill:#e07839}.tank{fill:#e3f0ef;stroke:#678f94;stroke-width:5}.tankside{fill:#c5dedc;stroke:#678f94;stroke-width:5}
+</style></defs>
+<rect width="1200" height="900" fill="#f4f6f5"/><rect x="35" y="32" width="1130" height="836" rx="12" fill="#fff" stroke="#dbe3e4" stroke-width="2"/><rect x="35" y="32" width="14" height="836" fill="#e07839"/>
+<text x="80" y="89" class="ink" font-size="34" font-weight="700">HERON  /  PERSPECTIVE CONCEPT</text>
+<text x="81" y="119" class="sub" font-size="17">1:72 TOY STUDY · 3 t REFERENCE LOAD · FORM AND ARRANGEMENT NOT VALIDATED</text>
+<path d="M80 143H1120" stroke="#d5e0df" stroke-width="2"/>
+<!-- rear landing gear -->
+<path d="M698 357L813 524L862 579 M548 300L409 476L375 531" fill="none" class="line"/>
+<path d="M839 580h65 M343 532h62" fill="none" class="line"/>
+<!-- rear tank -->
+<path d="M696 321Q695 280 724 274L751 289Q772 300 772 333V486Q770 519 748 523L718 508Q697 500 696 472Z" class="tankside"/>
+<path d="M696 321Q697 289 721 295Q746 301 747 333V484Q746 514 721 508Q697 502 696 472Z" class="tank"/>
+<path d="M703 362L741 372" fill="none" class="thin"/>
+<!-- upper gantry, right and front faces -->
+<path d="M346 349L556 260L767 338L552 432Z" class="white line"/>
+<path d="M346 349L552 432V468L346 384Z" class="shade line"/>
+<path d="M552 432L767 338V375L552 468Z" class="dark line"/>
+<path d="M441 354L558 304L670 345L550 397Z" fill="#d5e6e3" class="thin"/>
+<!-- container, front and right panels -->
+<path d="M432 449L560 505V644L432 588Z" class="white line"/>
+<path d="M560 505L673 454V593L560 644Z" class="shade line"/>
+<path d="M432 449L544 401L673 454L560 505Z" class="white line"/>
+<path d="M447 474L543 516V622L447 580Z M574 519L657 482V583L574 620Z" fill="none" class="thin"/>
+<path d="M461 479V586 M528 509V616 M593 511V611 M644 488V587" fill="none" class="thin"/>
+<circle cx="494" cy="552" r="16" fill="#8acbd1"/><path d="M484 552h20 M494 542v20" fill="none" class="thin"/>
+<path d="M444 444L470 433L486 440L460 451Z M626 440L651 429L669 436L644 447Z" class="orange"/>
+<!-- front gear and engines -->
+<path d="M370 362L300 591L260 644 M669 399L761 618L806 670" fill="none" class="line"/>
+<path d="M227 647H289 M778 674H848" fill="none" class="line"/>
+<path d="M348 332Q347 297 374 290L402 303Q422 314 422 346V506Q421 538 398 542L371 530Q349 522 348 493Z" class="tankside"/>
+<path d="M348 332Q349 300 373 307Q398 312 398 345V506Q397 536 372 530Q348 525 348 493Z" class="tank"/>
+<path d="M355 377L392 386" fill="none" class="thin"/>
+<path d="M356 518L337 554L399 566L410 536Z M711 498L694 532L755 544L765 518Z" class="shade line"/>
+<!-- cabin centre over cargo -->
+<path d="M465 271L465 211Q466 188 483 180L562 145L652 180L652 249L562 291Z" class="white line"/>
+<path d="M562 145L652 180L652 249L562 291Z" class="shade line"/>
+<path d="M480 213L515 198L515 237L480 252Z M526 194L553 182L553 221L526 233Z" class="screen thin"/>
+<path d="M575 182L610 195L610 228L575 245Z M619 199L641 207V236L619 247Z" class="screen thin"/>
+<path d="M480 180L565 144L654 179L569 218Z" fill="#f9fbfa" class="line"/>
+<path d="M540 151L556 144L577 152L561 159Z" class="orange"/>
+<path d="M493 272L493 294 M611 270V292" fill="none" class="line"/>
+<!-- hoist control -->
+<path d="M478 365L503 354L528 364L503 376Z" fill="#e07839" class="thin"/>
+<!-- visual callouts -->
+<path d="M660 208L830 174H1025 M749 400L882 360H1025 M570 571L844 582H1025 M345 528L222 583H106" fill="none" stroke="#9ab0b3" stroke-width="2"/>
+<circle cx="660" cy="208" r="5" fill="#e07839"/><circle cx="749" cy="400" r="5" fill="#e07839"/><circle cx="570" cy="571" r="5" fill="#e07839"/><circle cx="345" cy="528" r="5" fill="#e07839"/>
+<text x="845" y="164" class="ink" font-size="17" font-weight="700">TWO-PERSON CABIN</text><text x="845" y="188" class="sub" font-size="15">access and figure fit to test</text>
+<text x="892" y="350" class="ink" font-size="17" font-weight="700">SECTIONED TANKS</text><text x="892" y="374" class="sub" font-size="15">quantity and fit unresolved</text>
+<text x="853" y="571" class="ink" font-size="17" font-weight="700">STANDARD LOAD</text><text x="853" y="595" class="sub" font-size="15">hoist + separate flight locks</text>
+<text x="105" y="573" class="ink" font-size="17" font-weight="700">OUTBOARD ENGINES</text><text x="105" y="599" class="sub" font-size="15">plume clearance unverified</text>
+<path d="M80 742H1120" stroke="#d5e0df" stroke-width="2"/>
+<text x="80" y="782" class="ink" font-size="18" font-weight="700">WORKING SILHOUETTE · NOT A PACKING OR FLIGHT-QUALIFIED DESIGN</text>
+<text x="80" y="812" class="sub" font-size="16">Tankage, assembly joints, centre of mass, stability and container handling remain design checks.</text>
+<text x="80" y="841" class="sub" font-size="14">CROSSROADS 2081  /  HERON CONCEPT 01  /  SEE DIMENSIONED CONCEPT SHEET</text>
+</svg>

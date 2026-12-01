@@ -142,3 +142,17 @@ Use [Wave 1 descriptions](wave-1-vehicles.md) for each design, [physics and engi
 The first revision after this documentation baseline is recorded in the [decision/change log](decision-log.md).
 
 Unselected designs, numerical examples and suggested engineering remedies must stay labelled. The project has not yet approved exact vehicle masses, engine performance, shield dimensions, container ratings, mission ranges, connector tolerances, retail prices or manufacturing methods.
+
+## 9. Mission direction confirmed 30 November 2026
+
+Haven is normally occupied by two people with approximately 28-day rotations and a surface handover; temporary vacancy during two-person field excursions is accepted. The starter must be assessed for four people for seven days after a disruption, additional to normal handover consumption. Kestrel targets 2–5 days from Earth orbit to lunar orbit. A separate dedicated reactor and independent backup power support Haven. The initial habitat occupies a sheltered surface site; later Earth-built modules are placed in excavations and covered with regolith. Heron can carry Scout and two explorers to distant day-trip sites; unattended operation and safe return arrangements require analysis. Background construction equipment and a reactor accessory are future toyline directions. Detailed operations, infrastructure and outstanding analysis are recorded in the [mission architecture](mission-architecture.md).
+
+## 10. Toy-first design direction (30 November 2026)
+
+Organise future work as Minimal Viable Designs and Future Design Refinements. Prioritise enjoyable, modular toys and credible working concepts; defer detailed physics unless it changes a design decision. The shared container envelope, fictional gross mass and interfaces are the immediate bottleneck and must be co-designed with Heron and Kestrel. Heron is reusable for multiple lunar flights and can be disassembled into multiple standard containers for Kestrel to carry and assemble in lunar orbit; multiple Herons may be transported over various missions. Packing, number of trips, assembly and flight capability require design and rough checks. See [design gates](open-design-points.md#design-process--toy-first-gates-30-november-2026).
+
+## 11. Kestrel cargo target and mission gate review (30 November 2026)
+
+Kestrel targets four standard container positions plus its separate Wren berth, subject to layout, handling and mass checks. Compare positions on each side with a four-around-the-frame arrangement; preserve an occupied-module connection where feasible. Four positions do not establish the container count or trips needed to transport Heron, nor prove the ship fits its current size target. P0-01 is reviewed and complete for Minimal Viable Designs; detailed orbit, site, timing and logistics remain future refinements.
+
+First-wave propellant comes from Earth via Kestrel; lunar ice production is a later iteration. Kestrel is assumed highly reliable in autonomous operation and accommodates two passengers plus two operating crew when required. Test Heron as the surface fuel delivery vehicle, including the cost of its return flight. Compare clamped orbital assembly of containerised Heron with a background heavy-lift delivery fallback. See the [Heron and logistics study](designs/heron-logistics-study.md).

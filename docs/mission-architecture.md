@@ -1,105 +1,74 @@
-# Mission architecture — direct lunar rendezvous
+# Mission architecture — continuously occupied lunar outpost
 
-**Date:** 29 November 2026  
-**Status:** provisional operating sketch. Accepted constraints and proposed implementation are distinguished below; no orbit, flight duration or payload rating is selected.
+**Status:** Creator-confirmed mission character, 30 November 2026. Numerical durations are design targets, not demonstrated spacecraft capabilities. Orbits, site, vehicle ratings and support budgets remain open. This document defines reference cases for analysis, not flight certification.
 
-## 1. Constraints and roles
+## Purpose and setting
 
-- Crossroads, the orbital assembly station, is in LEO.
-- There is **no lunar orbital base**.
-- Kestrel, the Earth–Moon cargo ship, transports two standard loads and Wren, its utility tug, between Earth orbit and the lunar operating region.
-- Heron, the lunar container lander, carries one container between orbit and the surface.
-- Haven, the lunar outpost, includes Scout, its rover, and a simple surface container-transport function.
-- Expansion modules are made on Earth.
-- Propellant production and larger industrial services exist in the background. The small playset is not the refinery.
+Haven supports regolith sampling, resource mapping, habitat expansion and ground-based physics measurements that extend earlier work. Offstage satellites contribute observations and experiments. The activities also develop techniques for a future Mars mission; that mission is not yet defined.
 
-**Proposed operating pattern:** the lander meets the visiting cargo ship directly. Apollo demonstrates the general principle of lunar-orbit rendezvous between a landing craft and a separate transport spacecraft without an intervening station. It does not establish our reusable cargo handling, mass ratings or propellant-transfer system. [NASA, The Apollo Program](https://www.nasa.gov/the-apollo-program/)
+Haven normally remains occupied by two people, rotating every 28 days; temporary vacancy is permitted during two-person field excursions. The incoming pair overlaps with the outgoing pair on the surface. Design the initial outpost to support four for at least seven days after a disruption is recognised, in addition to supplies consumed during normal handover. Validate available volume, life support, water, food, waste handling, sleeping and emergency protection; the existing small modules have not demonstrated this capacity.
 
-References below to the LEO yard mean Crossroads; references to the carrier or cargo ship mean Kestrel. The tug is Wren, the lander is Heron, the outpost is Haven and its included rover is Scout. All names in the [Wave 1 naming roster](wave-1-vehicles.md#naming-roster) are accepted; the functional descriptions used here retain their existing meanings.
+The initial habitat is on an open surface site sheltered by nearby terrain, with engineered radiation protection still required. Later Earth-built pressure modules are installed in shallow excavations and covered with regolith. Background construction equipment prepares and covers them; excavation and construction equipment are planned future toyline additions. Suitability of the soil, module structural loads, shielding depth, access and thermal performance need analysis.
 
-“Lunar orbit” is a trajectory and rendezvous destination. It does not require a physical platform.
+A dedicated reactor, commissioned before occupation, supplies Haven from a separate location. Its separation, shielding, cable route and design are unselected. Independent backup power must sustain essential life support, heating and communications; its endurance must be sized to the failure and recovery plan. A separate reactor accessory is a future toyline direction; display distances can be compressed.
 
-## 2. Earth-built module delivery
+## Containerised lander transport
 
-### A. Prepare and transport
+Heron can be disassembled into components packed in multiple standard containers. Kestrel carries those containers to the lunar operating area for assembly before Heron's first mission; multiple Herons may be delivered over multiple missions. The number and contents of the containers, assembly and commissioning sequence, orbital handling, fuel delivery and number of trips are not yet designed. Kestrel targets four container positions; their fit and capacity are unverified, so no one-trip complete lander or simultaneous payload capacity is implied. This is a toy design requirement subject to layout and rough feasibility checks.
 
-1. Manufacture and equip the module on Earth.
-2. Launch it using the background Earth launch system.
-3. Prepare or inspect it at the LEO yard where the mission requires this, then secure it in the cargo ship's appropriate berth.
-4. Transfer to the selected lunar rendezvous orbit.
+## Route and infrastructure
 
-Every step must accommodate the complete module's mass, frame, centre of gravity, attachments and handling clearances. Sharing the external envelope does not establish a module's gross mass or lander compatibility.
+```text
+Earth manufacture / launch
+       ↓
+Crossroads: LEO assembly and service → Kestrel + Wren
+       ↓  target 2–5 days Earth orbit → lunar orbit
+Direct Kestrel ↔ Heron rendezvous ← background bulk tanker / support
+       ↓  one container, up to two crew
+Prepared landing area ↔ Haven ↔ local Scout excursions
+       ↓
+Heron carries Scout + two explorers → distant field site → Haven
+       ↑
+Samples / outgoing team → Heron → Kestrel → Earth-orbit return network
+```
 
-### B. Direct orbital handoff
+Crossroads' exact berth and nuclear servicing boundary, the lunar rendezvous orbit and transfer windows are open. There is no lunar orbital base. Kestrel normally has two operating crew and carries the two incoming Haven personnel separately; usable accommodation and a pressure passage must be demonstrated. Its four provisional container positions and separate Wren berth remain subject to mass and layout analysis. Multiple Kestrels and other support vehicles exist in the setting, though the line depicts one Kestrel.
 
-5. The lander rendezvouses with the cargo ship. Both match their trajectories and control the final approach.
-6. Transfer crew if required through an arrangement still to be designed. A pressure-compatible docking passage is a candidate.
-7. Move one container from the cargo berth to the lander's load position, using defined grapples, guides and restraints. The tug may assist within its eventual rating.
-8. Secure the flight latches and confirm the lander's propellant, reserves and centre-of-mass limits.
+Earth launch and crew return are background services. For the first wave, all propellant comes from Earth via Kestrel; lunar water/oxygen production is a later iteration. Heron is the first candidate for delivering Haven's surface fuel stock, subject to the [fuel-cycle study](designs/heron-logistics-study.md); an additional specialist vehicle is a fallback. No orbital depot is assumed. Heron normally parks at the prepared landing area. Surface refuelling remains an option; the later [container trade study](designs/heron-container-trade-study.md) instead models a tank carried for both legs without surface refuelling. The operational policy, storage, servicing and autonomous-flight provisions require design. Heron is not assumed to supply bulk propellant for the entire network.
 
-The lander's ground hoist does not automatically reach a cargo berth in every orbital docking orientation. The joined layout and load-transfer path must be drawn.
+## Site and timing
 
-Nuclear operating and shielding geometry remain applicable. Direct rendezvous does not mean the lander can approach the carrier's reactor end or that an inactive engine is instantly free of radiation/heat constraints.
+Compare NASA-identified south-polar candidate regions using terrain, illumination and thermal conditions, communications, science, evidence of resources, repeat landing access and the selected vehicles' trajectories. No candidate has been demonstrated to be a complete base site or a productive deposit. If the comparison is inconclusive, use the lunar South Pole region as the setting without claiming a specific validated site. A prepared landing/unloading area must be separated from Haven; separation and ejecta protection require analysis. See [NASA's candidate regions](https://www.nasa.gov/news-release/nasa-provides-update-on-artemis-iii-moon-landing-regions/) and [site selection assessment](https://ntrs.nasa.gov/citations/20250011660).
 
-### C. Descent and unloading
+Kestrel's target transit is **2–5 days from Earth orbit to lunar orbit**; return transit, arrival windows and turnaround need analysis. This travel-time target is distinct from the roughly 28-day service cadence. It does not select a propulsion system or establish that the target fits Kestrel's mass and envelope. Kestrel normally waits in lunar orbit through handover. Heron's independent orbital loiter capability and a delayed-rendezvous contingency must be sized; no duration is yet approved.
 
-9. The carrier remains in orbit while the lander performs its powered descent.
-10. The lander touches down in a prepared unloading area separated from occupied modules.
-11. With the lander standing securely, lower the container onto the surface handler and release it.
+A seven-day response to Haven is a target for emergency assistance, including vehicle availability, departure, flight and surface access. Assess whether the fleet and windows actually meet it; adjust contingency supplies and recovery arrangements if not. Four-person capacity does not by itself establish emergency evacuation capability.
 
-The exact separation requires plume/ejecta analysis. Display distances can be compressed; the fictional operation should preserve the distinction between a landing point and an occupied habitat.
+## Reference missions
 
-### D. Surface installation
+### 1. Delivery and crew rotation
 
-12. Move the container toward the outpost using its simple handling mechanism.
-13. Align it at its receiving position, establish stable support and secure the structural attachment.
-14. Connect the appropriate utilities and, for an occupied module, complete and check the isolated pressure connection before use.
+1. Launch Earth-built supplies or an expansion module to Earth orbit; Crossroads prepares the load where needed. Kestrel departs with its two operating crew, two incoming Haven personnel, Wren and compatible loads.
+2. Heron ascends from its surface base and directly rendezvouses with Kestrel. Transfer the incoming pair and one container through interfaces yet to be designed. The preferred case lands crew and cargo together; if mass, balance or reserves prevent this, schedule a separate cargo sortie.
+3. Heron descends to the prepared area. The arriving pair joins the outgoing pair at Haven for handover. The load is lowered onto the surface handling system and installed or distributed. An expansion module is excavated for and covered by background construction equipment after delivery.
+4. Service and refuel Heron as required. Kestrel waits in lunar orbit, with its own crew and support systems sized for the visit. The outgoing pair boards Heron and ascends directly to Kestrel. Heron requires a subsequent return to the surface, potentially uncrewed, with a separately budgeted landing and refuelling sequence.
+5. Kestrel returns the outgoing pair and selected samples through the Earth-orbit network. Track container occupancy: a returned sample load must fit an available berth and meet ascent and handling ratings. Rotation continues even if no expansion module is delivered.
 
-The current mechanism proposal is a **low trolley pulled by a manual winch along a prepared/guided path**. A sliding cradle is another option. The actual wheels/guides, anchoring, load retention, final support transfer and repeated use remain open. The hand-operated toy can represent powered or mechanically assisted machinery.
+The actual handover duration, number of cargo sorties, reactor operating zones, crew-transfer geometry and Kestrel waiting endurance remain open. Both crewed lander legs and the later uncrewed descent need propellant and reserves; no empty orbital leg is necessary to exchange the crews.
 
-The rover is not assigned the job of towing a full habitat container. No additional powered transporter is required by this proposal.
+### 2. Distant science excursion
 
-## 3. Return, pickup and crew rotation
+Heron carries Scout in its compatible carrier and the two Haven explorers to a distant field site beyond practical rover range from Haven. Heron remains at the site; the team deploys Scout, collects regolith samples, maps resources and deploys a long-running geophysical instrument, using background orbital observations to guide or complement the work. They return to Heron and fly back to Haven the same day. Suit consumables, battery energy, site illumination, navigation, communications, ascent propellant, landing effects and recovery must be demonstrated. Haven is temporarily unoccupied during the excursion, an accepted exception to normal continuous occupation. Remote monitoring, unattended operations and safe return arrangements require analysis.
 
-A return flight can carry a different compatible container, equipment for service or a selected crew complement. Confirm the mass case explicitly; delivering a heavy module and returning empty is different from lifting a heavy load from the surface.
+### 3. Local orbital assistance
 
-The lander accelerates into the rendezvous orbit, meets the carrier directly and transfers its load/crew through the designed interfaces. The carrier can then continue its mission. No permanent lunar orbital base supplies missing docking, accommodation or storage.
+Wren deploys from Kestrel to inspect and help secure a disabled spacecraft or loose module in the immediate operating area. The task uses a compatible grapple and requires a defined local manoeuvre budget, load, safe approach and casualty arrangement if applicable. It does not assume interorbital towing or long-range rescue.
 
-The outpost's normal occupancy target remains two. A crew-rotation plan must not silently assume extra residential or rescue capacity in the outpost, lander or cargo ship.
+## Decisions and analysis still required
 
-## 4. Which station functions can the lander cover?
-
-| Function | Proposed provision | Limit |
-|---|---|---|
-| Surface-to-orbit crew link | Lander cabin and direct rendezvous | Two normal crew positions; extra occupants are not established. |
-| Container exchange | Lander's single load position, matched ship handling and compatible interfaces | One load, within mass/centre-of-mass limits. |
-| Temporary waiting | Docked to the carrier or operating independently for a specified period | Power, thermal control, consumables and propellant must support that period. |
-| Consumable or fuel delivery | Appropriate tank/equipment container and transfer equipment | Capacity must be calculated; it is not a full carrier refill by default. |
-| Transport coordination | Vehicle navigation and communications | Contact coverage and contingency rendezvous still require a plan. |
-
-Long-term habitation, a permanent warehouse, major ship repair and industrial bulk-fuel supply are not assigned to the small lander.
-
-## 5. Parking and refuelling options
-
-The normal parking pattern is still open:
-
-- **Surface-based between visits:** supports local servicing and access to surface propellant, but needs suitable utilities, storage and ascent readiness.
-- **Orbiting between sorties:** needs independent endurance, navigation, attitude control, communications, thermal support and propellant.
-- **Temporarily docked to the carrier:** uses a visiting vehicle as the transfer point and depends on its schedule and supported interfaces.
-
-These are choices, not three simultaneous requirements.
-
-Refuelling the carrier at the lunar end remains part of the setting. A lander may deliver limited quantities if equipped for it. Routine large refills can use larger background tankers meeting the carrier directly; a permanent lunar orbital depot is not required.
-
-The feasibility study shows why this capacity must be explicit: a container-sized hydrogen vessel carries much less than a typical illustrative carrier refill. Surface production also pays the energy and propellant needed to get its products into orbit. [NASA, lunar-supplied depot architecture study](https://ntrs.nasa.gov/citations/20160012100)
-
-## 6. Next design checks
-
-1. Select a reference lunar rendezvous orbit and arrival/departure windows.
-2. Choose a normal lander parking/refuelling pattern.
-3. Draw crew and container transfer geometry for the joined ship/lander.
-4. Establish delivery, pickup and temporary-waiting load/endurance cases.
-5. Draw a simple surface-handler prototype and the module's final support arrangement.
-6. Confirm the background bulk-propellant delivery assumption.
-
-See [open design points](open-design-points.md) for the wider work list and [physics and engineering](physics-and-engineering.md) for the supporting constraints.
+- Compare candidate lunar orbits and actual surface access, transfer times, Kestrel waiting and Heron ascent/descent energy. Select Earth berth and nuclear operating/service boundaries.
+- Define remote monitoring, unattended operations and contingency arrangements during temporary vacancy for two-person excursions.
+- Budget the 28-day rotation, direct cargo transfer, propellant, empty Heron return, contingency reserves and background tanker throughput. Define response times and fallback if seven days cannot be met.
+- Check starter habitat volume and four-person support against the seven-day contingency. A NASA concept studies two people for about 30 days and four for seven contingency days, but uses a different, larger habitat; it is not evidence that Haven fits. [NASA habitat study](https://ntrs.nasa.gov/citations/20220013669).
+- Select a site only after comparing evidence and access; analyse reactor, backup power, radiation protection, landing ejecta and regolith-covered module loads.
+- Determine standard container gross mass, delivery and pickup ratings, occupied-module compatibility and detailed interfaces in the subsequent design points.
