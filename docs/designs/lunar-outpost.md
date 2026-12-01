@@ -33,7 +33,7 @@ Stay duration, habitat interior, airlock port arrangement, power, thermal/radiat
 
 Check the habitat and airlock interiors within the provisional envelope, then compare starter footprints and an expansion layout. Coordinate M08, P03, P09 and D06 in [TASKS.md](../../TASKS.md).
 
-Sources: [Wave 1 description](../wave-1-vehicles.md#6-haven--lunar-outpost-playset-including-scout-rover), [shared baseline](index.md), [NASA pressure-interface research](../../research/container-pressure-interfaces.md).
+Sources: [Wave 1 description](../wave-1-vehicles.md#6-haven--lunar-outpost-playset-including-scout-rover), [shared baseline](index.md), [NASA pressure-interface research](../../research/container-pressure-interfaces.md), [NASA Moon Base guide comparison](../../research/nasa-moon-base-guide-comparison.md).
 
 ## Confirmed mission direction (30 November 2026)
 

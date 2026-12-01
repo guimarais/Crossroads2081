@@ -154,3 +154,5 @@ Organise future work as Minimal Viable Designs and Future Design Refinements. Pr
 ## 11. Kestrel cargo target and mission gate review (30 November 2026)
 
 Kestrel targets four standard container positions plus its separate Wren berth, subject to layout, handling and mass checks. Compare positions on each side with a four-around-the-frame arrangement; preserve an occupied-module connection where feasible. Four positions do not establish the container count or trips needed to transport Heron, nor prove the ship fits its current size target. P0-01 is reviewed and complete for Minimal Viable Designs; detailed orbit, site, timing and logistics remain future refinements.
+
+First-wave propellant comes from Earth via Kestrel; lunar ice production is a later iteration. Kestrel is assumed highly reliable in autonomous operation and accommodates two passengers plus two operating crew when required. Test Heron as the surface fuel delivery vehicle, including the cost of its return flight. Compare clamped orbital assembly of containerised Heron with a background heavy-lift delivery fallback. See the [Heron and logistics study](designs/heron-logistics-study.md).
