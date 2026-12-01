@@ -52,3 +52,11 @@ This image is an investor-facing visual concept, not an engineering drawing or v
 The new A image was visually inspected. The original A, B and C renders remain available as reference material. The viewer defaults to A and retains the A/B/C comparison controls. This concept image communicates the requested 4:3:3 proportion but does not establish dimensional compliance; no automated test suite was added to this throwaway artifact.
 
 The [earlier base studies](../crossroads-leo/README.md) remain on hold. This prototype remains a throwaway visual study; it does not change accepted product documentation or establish engineering validation. There is no implementation issue for this appearance study, so its context and provisional verdict are captured here and in the prototype commit instead of the unrelated naming issue.
+
+This image is an investor-facing visual concept, not an engineering drawing or validated dimensional model. The illustrated geometry and fit should be treated as approximate.
+
+## Workshop container concept
+
+The [workshop concept render](workshop-container-concept.png) applies the same 4 × 3 × 3 m frame, end hatches, removable roof and side panels. Its tool storage, repair bench, compact fabricator and sample-analysis station are grouped along one interior long wall; the opposite side is left clear. See the [render prompt](workshop-concept-prompt.txt).
+
+This is a visual toy concept; the illustrated geometry and equipment fit are not engineering-validated.
