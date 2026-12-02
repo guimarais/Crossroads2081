@@ -80,3 +80,11 @@ This visual concept does not validate the proposed docking structure, clearances
 ## Frame-only container concept
 
 The [frame-only concept render](C01-standard_frame/frame-only-container-concept.png) presents an empty reusable 4 × 3 × 3 m cage with the shared corner nodes and open perimeter rails. The top and center of the base are left open, with no grapple or interior cross-rails. The [render prompt](C01-standard_frame/frame-only-concept-prompt.txt) records the design brief. The [Blender render](C01-standard_frame/frame-only-container-blender-render.png) uses black magnet inserts and a measured 55.556 × 41.667 × 41.667 mm envelope. This remains a visual concept, not a validated load-rated structure.
+
+## Geometry study 1
+
+**Status: closed as an exploratory comparison, 2 December 2026; no architecture selected or validated.** The preserved [Blender scene](C01-standard_frame/universal-access-study.blend) and [comparison render](C01-standard_frame/universal-access-study.png) show fixed-cage and opening-frame concepts in closed, figure-access and vehicle-loading views, including a proposed stacked arrangement. The scene and filenames are retained unchanged as the historical study.
+
+The study makes the access trade-off visible: fixed rails surround the play opening, while the illustrated movable rail clears that opening but projects into adjacent space. The stack, hinge, magnetic contacts and panels are visual placeholders, not tested mechanisms. The figure and vehicle are generic proxies; the full figure family, distinct panel designs, panel-led alternative and physical fit were not completed.
+
+On 2 December the creator abandoned the vehicle-inside-container concept. Consequently the vehicle-loading views are superseded; vehicles are instead intended to connect externally using the container's magnetic access points. The comparison can be closed as a record of initial exploration, not as evidence that any architecture, fit, stack strength or connection works. Future work must resolve figure access, interchangeable panels, stacking with an open side, rail clearance, external vehicle attachments and physical prototypes; the connector container remains deferred.
