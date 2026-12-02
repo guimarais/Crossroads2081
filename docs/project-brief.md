@@ -26,6 +26,24 @@ Starcom is the reference for compact figures, carrying relationships and interch
 
 The line should make collectors want to handle it: move crew, unload equipment, deploy vehicles, assemble structures, exchange modules and arrange work scenes. Display quality matters, but the objects must reward reconfiguration.
 
+Creative play across the playsets is the central design priority. Figures are integral to that play, and the shared system must also support stackable cargo, configurable spaces and vehicles that fold, expand or span multiple container positions. The open-frame concept is under review against alternative architectures; no single frame or panel construction has been selected for the line.
+
+The shared system is to be defined by cargo positions and connection interfaces rather than one mandatory cage. Containers must stack as cargo; vehicles need not stack, but must be able to connect to a 4 × 3 m face of a container and may deploy while attached. The precise interface, available faces and vehicle deployment clearances remain to be explored.
+
+Vehicles connect using the container's existing magnetic access points, whether against a wall exterior or an empty frame, rather than a special vehicle-only connection. Container stacking and vehicle attachment should use a shared magnetic connection family; contact arrangements and retention remain open.
+
+**2 December 2026:** Abandon the vehicle-inside-container concept. Vehicles and their components may connect externally to container magnetic access points and may fold, expand or assemble across positions, but the container's interior and openings no longer need to accommodate them. This decision does not remove larger vehicles carrying smaller vehicles elsewhere in the toyline. Earlier vehicle-loading and containerised-Heron studies are historical, not current requirements.
+
+Prototype magnetic contacts at the corners of each 4 × 3 face, allowing vehicles to use a subset. Explore locating geometry alongside the magnets to limit sliding and twisting while keeping connections removable by hand. Contact strength, additional points and any positive latch remain to be tested.
+
+Investigate intermediate magnetic access points if corner contacts cannot securely hold small vehicles. Target a container that remains stackable with one or more walls removed for interior play; which walls and loads are feasible requires testing. Compare a fixed cage, an opening or partial frame, and panel-led construction against figure access, interchangeable walls, stacking and vehicle play before selecting the architecture.
+
+Aim to expose at least one outward-facing long side for figure play while the container remains stacked. Geometry study 1 compared a fixed cage and an opening frame; its vehicle-inside-container views are superseded. Panel-led construction remains another candidate. Large vehicles may also separate into components and assemble during play.
+
+For the opening-frame candidate, explore two rigid end frames joined by a base and upper rails, with an outward-facing long-side rail removable or movable out of the way. Prefer captive moving structural parts where they do not obstruct adjacent cargo. Stacked strength and movement clearances remain untested; vehicle loading through the container is no longer a design target.
+
+Target opening the movable long-side rail while another container is stacked above, subject to stability testing. Use representative bunk, workshop and plain cargo walls plus an end-hatch panel, floor and ceiling in the comparison. Use clearly labelled provisional placeholders for the four figure roles; they do not validate final figure or furniture fit.
+
 ## 2. Accepted working direction
 
 | Area | Current direction |
@@ -66,6 +84,12 @@ The agreed articulation target is six simple joints: two shoulders, two hips and
 
 Figures must transfer between accessible cockpits, workstations and exterior work positions. A figure's seat count is not the same as an included figure count. The number of characters, total supplied figures, suit designs and rescue seating remain undecided.
 
+The figure roles to develop are an indoor figure, an EVA astronaut, a lunar-suit figure and an EVA figure with a more advanced NASA SAFER-like jet pack. Figures support play in the sets rather than forming a separate character-collecting line. Their relative dimensions, interchangeability and how the jet pack attaches are open.
+
+Habitation chairs and beds need fit only the less bulky indoor figure. Spaceship seats must fit space astronaut figures; Scout and Heron must fit lunar-suit figures. Fit and access for the jet-pack figure remain open.
+
+The jet-pack figure is primarily for exterior operations; spacecraft seats need not accommodate it while the pack is worn. Prototype a removable pack so the EVA figure can use a seat without it; a dedicated figure remains an option if the part proves impractical at this scale.
+
 There is no validated 25 mm figure mechanism yet. Any change to scale would be a line-wide decision, not a reason to mix incompatible scales.
 
 ## 4. The modular system
@@ -77,7 +101,7 @@ Accepted families are:
 - Purpose-built pressurised modules, including habitation, laboratory and workshop functions.
 - Unpressurised equipment and supply carriers.
 - Tank or consumable carriers with suitable specialised connections.
-- Rover/drone/equipment carriers with wide-opening panels and removable payload cradles.
+- Equipment carriers with wide-opening panels and removable payload cradles; carrying vehicles inside containers is superseded by the 2 December 2026 direction above.
 - A smaller equipment interface shared across tug, rover, base and container interiors.
 
 Structural connections must secure positively and release by hand, without loose fasteners or tools for normal play. The precise lock geometry is not selected. Structural mounting, robotic grasping, pressure passages, power/data and fluid transfer are related but distinct interfaces.
@@ -155,4 +179,4 @@ Organise future work as Minimal Viable Designs and Future Design Refinements. Pr
 
 Kestrel targets four standard container positions plus its separate Wren berth, subject to layout, handling and mass checks. Compare positions on each side with a four-around-the-frame arrangement; preserve an occupied-module connection where feasible. Four positions do not establish the container count or trips needed to transport Heron, nor prove the ship fits its current size target. P0-01 is reviewed and complete for Minimal Viable Designs; detailed orbit, site, timing and logistics remain future refinements.
 
-First-wave propellant comes from Earth via Kestrel; lunar ice production is a later iteration. Kestrel is assumed highly reliable in autonomous operation and accommodates two passengers plus two operating crew when required. Test Heron as the surface fuel delivery vehicle, including the cost of its return flight. Compare clamped orbital assembly of containerised Heron with a background heavy-lift delivery fallback. See the [Heron and logistics study](designs/heron-logistics-study.md).
+First-wave propellant comes from Earth via Kestrel; lunar ice production is a later iteration. Kestrel is assumed highly reliable in autonomous operation and accommodates two passengers plus two operating crew when required. Test Heron as the surface fuel delivery vehicle, including the cost of its return flight. The [Heron and logistics study](designs/heron-logistics-study.md) contains an older containerised-Heron comparison; vehicle-inside-container packaging is superseded by the 2 December 2026 direction above.
