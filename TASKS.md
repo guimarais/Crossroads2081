@@ -1,6 +1,6 @@
 # Crossroads 2081 — outstanding tasks
 
-Updated: **30 November 2026**.
+Updated: **2 December 2026**.
 
 This is the actionable completion checklist. Use [open design points](docs/open-design-points.md) for detailed rationale and dependencies, the [project brief](docs/project-brief.md) for accepted decisions, and the [documentation roadmap](docs/documentation-roadmap.md) for document contents.
 
@@ -8,7 +8,15 @@ All numerical study cases remain illustrative until adopted. Checking off a task
 
 ## Design gates and current sequence
 
-**Minimal Viable Designs:** Start with M02 and a provisional container envelope/load table. Iterate with D04, D02 and P01/P06/P07: draw the assembled lander, pack its disassembled components into standard containers, count Kestrel loads/trips, storyboard orbital assembly, and make simple play mock-ups. Use a rough repeated-flight and refuelling check to bound tankage and load; fictional mass and actual toy weight are separate. The mission character and representative route in M01 are sufficient to begin, while feasibility and exact choices remain open.
+**Current priorities and ongoing work:**
+
+1. **Container geometry and habitat — paused interview; M02, M08, P01/P04.** Resume Q9–Q11 in the [geometry handoff](docs/container-geometry-handoff.md): common pressure ports, deployable habitats and a shared handling family. Compare equipment, habitat and fuel shapes and sizes against launch, Kestrel, Heron, habitat and play needs. The 4 × 3 × 3 m envelope is a comparison case, not a limit or approved standard.
+2. **Container playability — ongoing; P01, P05/P06/P08.** Develop the [smooth-shell study](docs/container-playability-study.md): interchangeable removable long walls and access to a stacked lower room. Check furnished-wall and figure clearance, finger access, snap fits, load paths, stacking stability and vehicle attachments with physical prototypes. The chosen direction is for this study; dimensions and mechanisms remain unvalidated.
+3. **Heron, fuel and loads — ongoing trade study; M02/M05, D04.** Develop actual habitat, airlock, Scout and supply load cases; converge Heron's dry mass, tank geometry, propellant and reserves. The [fuel trade](docs/designs/heron-container-trade-study.md) screens a larger tank but does not prove its fit or performance. Draw the lander and demonstrate packing of its dry components and assembly hardware in at most four transport frames; operational propellant is separate.
+4. **Kestrel and orbital logistics — ongoing integration; M03/M06, D02.** Develop berths, wet-tank handling, crew accommodation and representative initial assembly, rotation and expansion manifests alongside Heron. Four cargo positions and trip counts remain unproven. Account for Earth launch, transfer, tank exchange and return; see the [Heron handoff](docs/heron-bottleneck-handoff.md).
+5. **System layouts and play — develop alongside the studies; D01–D08, P02/P03/P07/P09/P10.** Sketch the joined system, Haven and remaining vehicles; prototype loading, hoisting, connections, figure access and standalone play. Use the resulting fit and load evidence to revise the designs and compatibility/inventory plans.
+
+**Minimal Viable Designs:** Iterate these priorities with rough feasibility checks that affect size and interfaces. The initial Heron case is a loaded descent and two-person ascent with minimal cargo, using an attached operational tank supplied from Earth via Kestrel; tank exchange and support remain open. Fictional mass and actual toy weight are separate. The mission character and representative route in M01 are sufficient to begin, while feasibility and exact choices remain open.
 
 **Future Design Refinements:** Complete detailed orbit/site selection, full propulsion comparison and margins, nuclear servicing, thermal and radiation studies, logistics and emergency timing as needed. Promote a specific refinement when it materially changes the toy's layout, compatibility or plausible operating concept. Do not check off a task merely because its detailed parts are deferred.
 
@@ -22,7 +30,7 @@ All numerical study cases remain illustrative until adopted. Checking off a task
 - [ ] **M06 — Design direct orbital handoff:** draw Kestrel/lander rendezvous, crew transfer, container alignment, grapple/handling and separation. Size any temporary waiting capability without a lunar orbital base.
 - [ ] **M07 — Size background propellant support:** document surface production, electrical power, storage, bulk delivery and direct tanker/customer transfer assumptions. Establish what the small lander can actually supply.
 
-  First-wave baseline: Earth-supplied fuel via Kestrel, with Heron as the first surface-delivery candidate; lunar ice production is a later iteration. See the [logistics study](docs/designs/heron-logistics-study.md).
+  First-wave baseline: Earth-supplied fuel via Kestrel and an attached operational tank for Heron's initial sortie; lunar ice production is a later iteration. Surface bulk-fuel delivery remains to be studied. The later [handoff](docs/heron-bottleneck-handoff.md) supersedes the older logistics study's initial surface-refuelling and field-excursion assumptions.
 - [ ] **M08 — Define the outpost's minimum operating case:** choose stay duration, power, life support, airlock layout, thermal/radiation provisions and stable surface support for the two-person starter habitat and separate two-person EVA airlock.
 
 **Suggested starting sequence:** M02 ↔ D04 ↔ D02 ↔ P01/P06/P07, using M01 as a working mission basis and targeted M05 estimates. Iterate layouts and prototypes before detailed physics closure.
