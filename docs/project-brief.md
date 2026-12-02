@@ -32,6 +32,8 @@ The shared system is to be defined by cargo positions and connection interfaces 
 
 Vehicles connect using the container's existing magnetic access points, whether against a wall exterior or an empty frame, rather than a special vehicle-only connection. Container stacking and vehicle attachment should use a shared magnetic connection family; contact arrangements and retention remain open.
 
+**2 December 2026 — playability study:** Adopt the smooth-shell container for the current design study. Its two large long-side panels are interchangeable, removable snap-fit walls; the floor, ceiling and short-end panels are fixed. Dimensions, snap details and stack strength remain open. See the [smooth-shell study](../assets/prototypes/standard-container/C06-smooth-shell-study/README.md). This supersedes the earlier open-frame appearance preference for this study.
+
 **2 December 2026:** Abandon the vehicle-inside-container concept. Vehicles and their components may connect externally to container magnetic access points and may fold, expand or assemble across positions, but the container's interior and openings no longer need to accommodate them. This decision does not remove larger vehicles carrying smaller vehicles elsewhere in the toyline. Earlier vehicle-loading and containerised-Heron studies are historical, not current requirements.
 
 Prototype magnetic contacts at the corners of each 4 × 3 face, allowing vehicles to use a subset. Explore locating geometry alongside the magnets to limit sliding and twisting while keeping connections removable by hand. Contact strength, additional points and any positive latch remain to be tested.

@@ -12,3 +12,6 @@ An interchangeable, removable surface, such as a wall, end, floor or ceiling, us
 
 **Custom container**:
 A container configured from selected panels and fittings.
+
+**Interchangeable long wall**:
+A removable long-side wall that can be fitted on either side of a container, with any interior features facing inward. Different walls provide different room functions.
