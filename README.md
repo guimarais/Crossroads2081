@@ -21,6 +21,7 @@ For the prioritised action checklist, see [outstanding tasks](TASKS.md).
 | [Decision/change log](docs/decision-log.md) | Changes after the initial documentation baseline, including the lunar outpost and rover bundle. |
 | [Mission architecture draft](docs/mission-architecture.md) | Direct carrier/lander rendezvous, surface delivery and installation, return missions and remaining logistics choices. |
 | [Selected logo and branding](assets/branding/README.md) | Selected option C, with horizontal/stacked/symbol arrangements and links to the concept archive and prompts. |
+| [Lunar base program comparison](research/lunar-base-program-comparison.md) | NASA Artemis and China-led ILRS architectures, gaps, design lessons and openly reusable image sources. |
 | [Original physical-feasibility audit](research/physical-feasibility.md) | The dated research assessment underpinning the physics document, including illustrative calculations and primary-source links. |
 
 ## The current first wave
