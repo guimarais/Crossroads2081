@@ -2,6 +2,8 @@
 
 Research snapshot: **3 December 2026**. Prepared as a design reference for Crossroads 2081. Program plans and schedules change; public descriptions are not engineering specifications. This is a comparison of the NASA-led Artemis/Moon Base effort and China's International Lunar Research Station (ILRS), including the related, separately managed Chinese crewed lunar program. Partners and suppliers are named where relevant. It is not a claim that either base is operational.
 
+Companion study: [Large modular LEO stations and spacecraft shipyards](leo-station-and-shipyard-study.md).
+
 ## Executive comparison
 
 NASA describes a phased south-polar Moon Base: robotic exploration and early demonstrations, followed by infrastructure and ultimately a permanent outpost. Its 2026 plan changes the mission sequence: Artemis III is an Earth-orbit test, while a later crewed landing is targeted for 2028. NASA has paused Gateway in its current form. Its November 2026 lander description has Starship HLS rendezvous with Orion in Earth orbit, then help transport it to lunar orbit. [NASA mission update](https://www.nasa.gov/missions/artemis/nasas-artemis-iii-mission-to-test-future-moon-lander-operations/); [NASA lander update](https://www.nasa.gov/missions/artemis/nasa-partners-accelerate-lander-development-for-2028-moon-missions/); [NASA policy update](https://www.nasa.gov/news-release/nasa-unveils-initiatives-to-achieve-americas-national-space-policy/); [Moon Base phases](https://www.nasa.gov/moonbase-phases/).
