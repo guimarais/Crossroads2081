@@ -26,6 +26,8 @@ Starcom is the reference for compact figures, carrying relationships and interch
 
 The line should make collectors want to handle it: move crew, unload equipment, deploy vehicles, assemble structures, exchange modules and arrange work scenes. Display quality matters, but the objects must reward reconfiguration.
 
+**Real-world research and toy design:** Keep studies of real spacecraft and engineering distinct from studies of the fictional setting and physical toys. Real-world designs and physics are valuable references, not hard limits on the toyline: playability, size, access and mechanisms may justify an intentional departure. Identify such departures and their implications instead of presenting a toy mechanism or fictional capability as demonstrated real-world engineering. This direction does not by itself change the line's scale, safety requirements or any specific vehicle design.
+
 Creative play across the playsets is the central design priority. Figures are integral to that play, and the shared system must also support stackable cargo, configurable spaces and vehicles that fold, expand or span multiple container positions. The open-frame concept is under review against alternative architectures; no single frame or panel construction has been selected for the line.
 
 The shared system is to be defined by cargo positions and connection interfaces rather than one mandatory cage. Containers must stack as cargo; vehicles need not stack, but must be able to connect to a 4 × 3 m face of a container and may deploy while attached. The precise interface, available faces and vehicle deployment clearances remain to be explored.
