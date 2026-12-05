@@ -35,3 +35,14 @@ The interconnected production and logistics facilities that supply the Earth–M
 **Industrial bootstrap**:
 The buildup of off-Earth productive capability from an initial supply of equipment and materials, with successive capabilities enabling further production and expansion.
 _Avoid_: Self-replication, unless the ability to reproduce the required production system has actually been established.
+
+**Launch assist**:
+A system that supplies part of a departing package's energy or velocity before another system completes insertion or escape.
+_Avoid_: Orbital launcher, when only assistance has been established.
+
+**Launched package**:
+The complete mass accelerated by a launch system, including the delivered cargo, its carrier, containment, guidance and any attached propulsion hardware.
+_Avoid_: Payload, when the calculation includes more than the delivered cargo.
+
+**Bulk cargo**:
+Industrial material transported as a commodity rather than as an occupied habitat or finished spacecraft module. Its tolerance of acceleration and handling must be established for its particular packaging.

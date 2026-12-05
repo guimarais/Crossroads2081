@@ -23,6 +23,7 @@ For the prioritised action checklist, see [outstanding tasks](TASKS.md).
 | [Selected logo and branding](assets/branding/README.md) | Selected option C, with horizontal/stacked/symbol arrangements and links to the concept archive and prompts. |
 | [Lunar base program comparison](research/lunar-base-program-comparison.md) | NASA Artemis and China-led ILRS architectures, gaps, design lessons and openly reusable image sources. |
 | [Large LEO stations and spacecraft shipyards](research/leo-station-and-shipyard-study.md) | Station history, human limits, shipyards, bootstrapping from current bases, a theoretical 2081 supply chain and precision fermentation. |
+| [Escaping gravity wells](research/escaping-gravity-wells-study.md) | Alternatives to chemical launch, exotic propulsion and an interactive Earth/Moon/Mars physics explorer. |
 | [Original physical-feasibility audit](research/physical-feasibility.md) | The dated research assessment underpinning the physics document, including illustrative calculations and primary-source links. |
 
 ## The current first wave

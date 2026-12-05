@@ -192,3 +192,11 @@ This supersedes DEC-013's deferral of raw-material manufacturing wherever initia
 Material independence applies to the wider Earth–Moon industrial network, with Crossroads receiving feedstock and parts from specialized off-Earth facilities. The mature capability exists at the 2081 story opening after an earlier buildup; it is not required on the station's first construction flight. The study must trace a bootstrap from present-day ISS/Tiangong capabilities and separately theorize the mature Crossroads supply chain. Precision fermentation must be assessed as part of the solution.
 
 The creator prioritizes explaining the bootstrap instead of selecting the proposed import-exception list. Coverage and permanent exceptions therefore remain open. This clarifies DEC-014's wording about initial independence: broad independence is the mature setting objective, while the bootstrap may begin with Earth-delivered seed machines and supplies. Numerical scale, routes, process choices, layout and feasibility remain unselected.
+
+## DEC-016 — Escaping-gravity-wells research scope
+
+**Date:** 5 December 2026. **Status:** creator-confirmed study brief; no launch architecture selected.
+
+The [escaping-gravity-wells study](../research/escaping-gravity-wells-study.md) compares Earth, Moon and Mars, distinguishing surface-to-orbit, escape, in-space transfer and arrival/capture. It covers chemical-launch alternatives and exotic propulsion from demonstrated hardware through speculative physics, with explicit evidence tiers and a known-physics 2081 shortlist.
+
+Compare people/fragile modules with rugged bulk cargo using an illustrative one-tonne launched package. Use transparent energy, acceleration, infrastructure, atmosphere and capture comparisons rather than unsupported cost forecasts. Provide an interactive physics explorer linked from Studies. The creator confirmed the complete brief after two interview rounds. Recommendations remain provisional; the fleet, adopted propulsion and future launch-system selection are separate decisions. The prototype's verdict is pending creator review.
