@@ -8,7 +8,7 @@ This documentation captures the material decisions, reasoning and unresolved iss
 
 ## Start here
 
-For the prioritised action checklist, see [outstanding tasks](TASKS.md).
+For the prioritised action checklist, see [outstanding tasks](TASKS.md). For the live site and deployment workflow, see [website publishing](docs/website-publishing.md).
 
 | Document | What it tells you |
 |---|---|
