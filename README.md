@@ -24,6 +24,7 @@ For the prioritised action checklist, see [outstanding tasks](TASKS.md). For the
 | [Lunar base program comparison](research/lunar-base-program-comparison.md) | NASA Artemis and China-led ILRS architectures, gaps, design lessons and openly reusable image sources. |
 | [Large LEO stations and spacecraft shipyards](research/leo-station-and-shipyard-study.md) | Station history, human limits, shipyards, bootstrapping from current bases, a theoretical 2081 supply chain and precision fermentation. |
 | [Escaping gravity wells](research/escaping-gravity-wells-study.md) | Alternatives to chemical launch, exotic propulsion and an interactive Earth/Moon/Mars physics explorer. |
+| [Nuclear applications in space](research/site-preview/nuclear-applications.html) | Technical one-pager comparing radioisotope heat and electricity, fission power, nuclear propulsion and advanced concepts, with evidence and maturity labels. |
 | [Original physical-feasibility audit](research/physical-feasibility.md) | The dated research assessment underpinning the physics document, including illustrative calculations and primary-source links. |
 
 ## The current first wave

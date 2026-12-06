@@ -46,3 +46,26 @@ _Avoid_: Payload, when the calculation includes more than the delivered cargo.
 
 **Bulk cargo**:
 Industrial material transported as a commodity rather than as an occupied habitat or finished spacecraft module. Its tolerance of acceleration and handling must be established for its particular packaging.
+
+### Space nuclear systems
+
+**Radioisotope heater unit (RHU)**:
+A device that supplies useful heat directly from radioactive decay.
+_Avoid_: RTG, when no electrical conversion is provided.
+
+**Radioisotope thermoelectric generator (RTG)**:
+A generator that converts radioactive decay heat into electricity through thermoelectric elements.
+_Avoid_: Reactor, which implies a controlled chain reaction in this context.
+
+**Fission power system**:
+A system that converts heat from a controlled nuclear fission chain reaction into electricity.
+
+**Nuclear thermal propulsion (NTP)**:
+Propulsion in which reactor heat directly heats propellant that expands through a nozzle to generate thrust.
+
+**Nuclear electric propulsion (NEP)**:
+Propulsion in which a nuclear source supplies electricity to electric thrusters.
+_Avoid_: Ion propulsion as a synonym; electric propulsion can use other thrusters and other energy sources.
+
+**Bimodal nuclear system**:
+A reactor system with operating modes for both propulsion and electrical power generation.
