@@ -168,3 +168,35 @@ The [working design index](designs/index.md) records the shared design baseline 
 ## DEC-012 — Four Kestrel container positions and mission gate review
 
 **Date:** 30 November 2026. Kestrel provisionally targets four standard container positions and its separate Wren berth, replacing the prior two-position target. Test packing, handling, crew accommodation, occupied-module access, tankage, propulsion, mass and the existing size target. The number of containers and trips for a disassembled Heron remains open. P0-01 is reviewed and complete for Minimal Viable Designs; detailed mission physics remains future refinement.
+
+## DEC-013 — LEO study scope and assembly-first shipyard mission
+
+**Date:** 4 December 2026. **Status:** creator-confirmed research scope and mission priority.
+
+The [LEO station and shipyard study](../research/leo-station-and-shipyard-study.md) combines real-world engineering evidence with separate implications for Crossroads in 2081. Its initial shipyard mission prioritizes assembly, outfitting, repair and refueling of spacecraft from Earth-launched parts. Manufacturing from raw materials is assessed as a later capability.
+
+This confirms the study direction. Station population, dimensions, orbit, layout, customer workload, resupply resilience and hazardous-work boundaries remain open. The existing four-person station brief is not resized by this decision.
+
+## DEC-014 — Earth–Moon customers and broad initial material independence
+
+**Date:** 4 December 2026. **Status:** creator-confirmed customer priority and capability objective; independence boundary unresolved.
+
+The shipyard primarily serves the modular Earth–Moon fleet: Kestrel, transfer vehicles and delivered lunar hardware. General satellite servicing is secondary. The creator requires broad material independence initially, rather than a starting objective limited to surviving missed resupply deliveries through reserves, recycling and imported specialist parts.
+
+This supersedes DEC-013's deferral of raw-material manufacturing wherever initial independence requires that capability. Assembly, outfitting, repair and refueling remain the principal customer-facing activities. Whether independence belongs to the station or a wider Earth–Moon network, permitted Earth imports, material coverage, and the meaning of initial operation remain open. The requirement has not been demonstrated feasible, and it does not yet select population, size or layout.
+
+## DEC-015 — Bootstrap current bases into the mature 2081 network
+
+**Date:** 4 December 2026. **Status:** creator-confirmed research direction and network boundary.
+
+Material independence applies to the wider Earth–Moon industrial network, with Crossroads receiving feedstock and parts from specialized off-Earth facilities. The mature capability exists at the 2081 story opening after an earlier buildup; it is not required on the station's first construction flight. The study must trace a bootstrap from present-day ISS/Tiangong capabilities and separately theorize the mature Crossroads supply chain. Precision fermentation must be assessed as part of the solution.
+
+The creator prioritizes explaining the bootstrap instead of selecting the proposed import-exception list. Coverage and permanent exceptions therefore remain open. This clarifies DEC-014's wording about initial independence: broad independence is the mature setting objective, while the bootstrap may begin with Earth-delivered seed machines and supplies. Numerical scale, routes, process choices, layout and feasibility remain unselected.
+
+## DEC-016 — Escaping-gravity-wells research scope
+
+**Date:** 5 December 2026. **Status:** creator-confirmed study brief; no launch architecture selected.
+
+The [escaping-gravity-wells study](../research/escaping-gravity-wells-study.md) compares Earth, Moon and Mars, distinguishing surface-to-orbit, escape, in-space transfer and arrival/capture. It covers chemical-launch alternatives and exotic propulsion from demonstrated hardware through speculative physics, with explicit evidence tiers and a known-physics 2081 shortlist.
+
+Compare people/fragile modules with rugged bulk cargo using an illustrative one-tonne launched package. Use transparent energy, acceleration, infrastructure, atmosphere and capture comparisons rather than unsupported cost forecasts. Provide an interactive physics explorer linked from Studies. The creator confirmed the complete brief after two interview rounds. Recommendations remain provisional; the fleet, adopted propulsion and future launch-system selection are separate decisions. The prototype's verdict is pending creator review.

@@ -26,11 +26,15 @@ Starcom is the reference for compact figures, carrying relationships and interch
 
 The line should make collectors want to handle it: move crew, unload equipment, deploy vehicles, assemble structures, exchange modules and arrange work scenes. Display quality matters, but the objects must reward reconfiguration.
 
+**Real-world research and toy design:** Keep studies of real spacecraft and engineering distinct from studies of the fictional setting and physical toys. Real-world designs and physics are valuable references, not hard limits on the toyline: playability, size, access and mechanisms may justify an intentional departure. Identify such departures and their implications instead of presenting a toy mechanism or fictional capability as demonstrated real-world engineering. This direction does not by itself change the line's scale, safety requirements or any specific vehicle design.
+
 Creative play across the playsets is the central design priority. Figures are integral to that play, and the shared system must also support stackable cargo, configurable spaces and vehicles that fold, expand or span multiple container positions. The open-frame concept is under review against alternative architectures; no single frame or panel construction has been selected for the line.
 
 The shared system is to be defined by cargo positions and connection interfaces rather than one mandatory cage. Containers must stack as cargo; vehicles need not stack, but must be able to connect to a 4 × 3 m face of a container and may deploy while attached. The precise interface, available faces and vehicle deployment clearances remain to be explored.
 
 Vehicles connect using the container's existing magnetic access points, whether against a wall exterior or an empty frame, rather than a special vehicle-only connection. Container stacking and vehicle attachment should use a shared magnetic connection family; contact arrangements and retention remain open.
+
+**2 December 2026 — playability study:** Adopt the smooth-shell container for the current design study. Its two large long-side panels are interchangeable, removable snap-fit walls; the floor, ceiling and short-end panels are fixed. Dimensions, snap details and stack strength remain open. See the [smooth-shell study](../assets/prototypes/standard-container/C06-smooth-shell-study/README.md). This supersedes the earlier open-frame appearance preference for this study.
 
 **2 December 2026:** Abandon the vehicle-inside-container concept. Vehicles and their components may connect externally to container magnetic access points and may fold, expand or assemble across positions, but the container's interior and openings no longer need to accommodate them. This decision does not remove larger vehicles carrying smaller vehicles elsewhere in the toyline. Earlier vehicle-loading and containerised-Heron studies are historical, not current requirements.
 

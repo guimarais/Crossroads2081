@@ -1,0 +1,9 @@
+# Stacked-room construction — throwaway prototype
+
+**Question:** Can a lower container open for figure play while a closed container stays attached above it? Compare a fixed cage, a frame with a removable front rail, and a panel-led structure.
+
+Open `stacked-room-prototype.blend` in Blender or view `comparison.png`. The original cargo-container scene is separate. The mockups show the lower long wall removed and set aside, with placeholder furnishings on it and on the opposite wall. Both long walls are intended to be interchangeable and fit either side; attachments are not designed here.
+
+The reference envelope is 55.6 × 41.7 × 41.7 mm at 1:72 (4 × 3 × 3 m); dimensions remain open. The figure is an approximate 25 mm proxy. For this prototype, cap long-wall furniture projection at **0.8 m** (11.1 mm at 1:72), measured inward from the inner wall face. With a 3.0 m external width and provisional 0.1 m thickness per wall, two opposing maximum-depth fittings leave a **1.2 m** (16.7 mm) central corridor. This is within the 0.9 m limit. Keep all long-wall fittings within their own 0.8 m-deep zone, including doors and moving parts in their play positions, to prevent opposing fittings from overlapping. Reserve the central corridor for figures and circulation; end-wall fittings and structural parts must also stay out of it. The sideways figure and hand clearances are not validated: the actual figure width, wall thickness and any connectors remain open.
+
+The models are visual comparisons, not working assemblies: the upper units are solid placeholders; support, stiffness, attachment, wall removal, magnets, finger clearances and vehicle fit are not validated. In particular, the partial-frame model does not demonstrate a load path after removing its front rail. Physical mockups and a full set of wall combinations are still needed. No architecture has been selected.
