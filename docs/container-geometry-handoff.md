@@ -1,6 +1,8 @@
 # Container geometry and lunar habitat — paused design interview
 
-**Date:** 1 December 2026. **Status:** paused at the creator's request; no geometry, dimensions, interface specification or implementation has been approved. This handoff records interview decisions and questions, not qualified spacecraft designs. Resume with Q9–Q11 below.
+**Date:** 1 December 2026. **Status:** paused at the creator's request; no engineering geometry, dimensions or interface specification has been approved. Resume with Q9–Q11 below when this study is picked up.
+
+**Relationship to the current toy study:** The later [toy-first draft](wave-1-toy-draft.md) uses a provisional 4 × 3 × 3 m transport envelope and corner magnets for toy layouts. This handoff remains an open engineering study: compare credible alternatives, including larger modules, without treating that toy envelope as a physical design limit. Differences in toy and fictional proportions may be retained or may prompt a design revision; neither equivalence nor feasibility has been established. The questions below remain unanswered.
 
 ## Direction agreed in this interview
 
