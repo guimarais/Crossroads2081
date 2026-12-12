@@ -3,6 +3,8 @@
 **Updated:** 30 November 2026
 **Status:** basic design work in progress.
 
+**Current toy study:** Use the later [Wave 1 toy draft](../wave-1-toy-draft.md) where audience, packaging or attachment assumptions below and in the individual designs conflict. The shared envelope and corner magnets remain provisional; the separate [geometry handoff](../container-geometry-handoff.md) retains open engineering alternatives.
+
 These working documents develop the six physical designs in the five-entry first wave. They carry forward current requirements and identify the layouts and decisions needed next. Drawings, dimensions and mechanisms remain provisional until reviewed.
 
 | Task | Design | Working document |

@@ -1,5 +1,7 @@
 # Wave 1 vehicles and playsets
 
+> **New toy-first draft:** The [7 December modular toy draft](wave-1-toy-draft.md) updates the intended audience, structural connections and vehicle packaging. Where it conflicts with the earlier baseline below, use the new draft for the current toy study; its mechanisms and layouts remain provisional.
+
 **Baseline:** 29 November 2026. These are provisional concept descriptions, not finished engineering specifications.
 
 Read the [project brief](project-brief.md) for the line's purpose and decision status, and [physics and engineering](physics-and-engineering.md) for the reasoning. All six names in the [naming roster](#naming-roster) are accepted; functional descriptions remain in use alongside them. Character and organisation names remain open.

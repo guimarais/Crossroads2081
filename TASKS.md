@@ -1,21 +1,24 @@
 # Crossroads 2081 — outstanding tasks
 
-Updated: **5 December 2026**.
+Updated: **12 December 2026**.
 
 This is the actionable completion checklist. Use [open design points](docs/open-design-points.md) for detailed rationale and dependencies, the [project brief](docs/project-brief.md) for accepted decisions, and the [documentation roadmap](docs/documentation-roadmap.md) for document contents.
 
 All numerical study cases remain illustrative until adopted. Checking off a task requires its result to be recorded in the relevant document, drawing or prototype log.
 
+**Current baseline:** The [7 December toy-first draft](docs/wave-1-toy-draft.md) is the working direction for audience, toy packaging and structural attachment where older documents differ. Its 1:72 scale, 4 × 3 × 3 m transport envelope, corner magnets and four Kestrel berths are provisional design inputs, not verified mechanisms or flight capabilities. The separate [geometry interview](docs/container-geometry-handoff.md) remains open for physically credible habitat, fuel and handling alternatives, including sizes outside that toy envelope. Its results can inform the fiction and prompt toy revisions; no one-to-one fit or engineering validation is assumed.
+
 ## Design gates and current sequence
 
 **Current priorities and ongoing work:**
 
-1. **Container geometry and habitat — paused interview; M02, M08, P01/P04.** Resume Q9–Q11 in the [geometry handoff](docs/container-geometry-handoff.md): common pressure ports, deployable habitats and a shared handling family. Compare equipment, habitat and fuel shapes and sizes against launch, Kestrel, Heron, habitat and play needs. The 4 × 3 × 3 m envelope is a comparison case, not a limit or approved standard.
-2. **Container playability — ongoing; P01, P05/P06/P08.** Develop the [smooth-shell study](docs/container-playability-study.md): interchangeable removable long walls and access to a stacked lower room. Check furnished-wall and figure clearance, finger access, snap fits, load paths, stacking stability and vehicle attachments with physical prototypes. The chosen direction is for this study; dimensions and mechanisms remain unvalidated.
-3. **Heron, fuel and loads — ongoing trade study; M02/M05, D04.** Develop actual habitat, airlock, Scout and supply load cases; converge Heron's dry mass, tank geometry, propellant and reserves. The [fuel trade](docs/designs/heron-container-trade-study.md) screens a larger tank but does not prove its fit or performance. Draw the lander and demonstrate packing of its dry components and assembly hardware in at most four transport frames; operational propellant is separate.
+1. **Shared toy geometry — next; D02/D04, P01/P08.** Update the [Kestrel blockout](assets/prototypes/wave-1-modularity/README.md) with candidate corner contacts and locating details; check all four berths, Scout orientations, removable walls, drive deployment and hand access. Model Heron's folded and deployed carrier and its load clearance. Record dimensions, collisions and unresolved mechanisms.
+2. **Physical playability — next; P05–P08, F06.** Build simple mockups of connections and accessible interiors. Test magnetic retention and release, encapsulation, figure and finger access, balance, repeated handling and stacking. Removable long walls remain a candidate from the [smooth-shell study](docs/container-playability-study.md); the former pull-release latch is superseded for the toy study.
+3. **Heron, fuel and loads — ongoing trade study; M02/M05, D04.** Develop representative habitat, airlock, Scout and supply load cases; converge engineering estimates for Heron's dry mass, tank geometry, propellant and reserves. The [fuel trade](docs/designs/heron-container-trade-study.md) screens a larger tank but does not prove its fit or performance. Separately test the toy draft's container-envelope folded carrier and removable command module; the older four-frame engineering transport case remains an unproven comparison, with operational propellant separate.
 4. **Kestrel and orbital logistics — ongoing integration; M03/M06, D02.** Develop berths, wet-tank handling, crew accommodation and representative initial assembly, rotation and expansion manifests alongside Heron. Four cargo positions and trip counts remain unproven. Account for Earth launch, transfer, tank exchange and return; see the [Heron handoff](docs/heron-bottleneck-handoff.md).
 5. **System layouts and play — develop alongside the studies; D01–D08, P02/P03/P07/P09/P10.** Sketch the joined system, Haven and remaining vehicles; prototype loading, hoisting, connections, figure access and standalone play. Use the resulting fit and load evidence to revise the designs and compatibility/inventory plans.
 6. **Earth–Moon orbit, propulsion and delivery comparison — active; M01–M06, D02/D04.** Compare Earth and lunar orbit reference cases, Kestrel's nuclear-thermal and alternative propulsion, autonomous round-trip mass, nuclear safety, two/four/more position layouts and Heron versus a single-use cargo landing mechanism. Kestrel completely supplies Heron in Wave 1. Analyse routine deliveries and initial Heron assembly separately; see the [first synthesis](research/earth-moon-reference-study.md) and the agreed [mission architecture](docs/mission-architecture.md). Matched trajectories, year-long windows and vehicle sizing remain open.
+7. **Habitat geometry and interfaces — open engineering study; M02/M08, P01/P04.** Resume Q9–Q11 in the [geometry handoff](docs/container-geometry-handoff.md) when developing pressure ports, deployable habitats and handling families. Compare equipment, habitat and fuel alternatives, including larger sizes, against launch, logistics, occupancy and play. The toy envelope is a provisional comparison case, not an engineering constraint.
 
 **Minimal Viable Designs:** Iterate these priorities with rough feasibility checks that affect size and interfaces. The initial Heron case is a loaded descent and two-person ascent with minimal cargo, using an attached operational tank supplied from Earth via Kestrel; tank exchange and support remain open. Fictional mass and actual toy weight are separate. The mission character and representative route in M01 are sufficient to begin, while feasibility and exact choices remain open.
 
@@ -43,7 +46,7 @@ Basic design for each vehicle and base/habitat includes its silhouette, major co
 - [ ] **D01 — Crossroads station:** develop the [basic design](docs/designs/crossroads-station.md) and produce dimensioned views showing its three pressure modules, hub, airlock, arm, assembly frame, docking clearance, solar arrays and radiators.
 - [ ] **D02 — Kestrel:** develop the [basic design](docs/designs/kestrel.md); compare two, four and more cargo/fuel positions, a separate tug berth, crew accommodation, one occupied pressure-module connection, credible tanks, shielding and propulsion. The earlier toy-length target is not a hard limit; record resulting size at 1:72.
 - [ ] **D03 — Utility tug:** develop the [basic design](docs/designs/utility-tug.md); set dimensions, cockpit/enclosure, tools, grapples, local manoeuvre budget, tow limits and rescue arrangement.
-- [ ] **D04 — Container lander:** develop the [basic design](docs/designs/container-lander.md); draw loaded, unloaded and hoisting configurations; check belly clearance, legs, centre of mass, flight locks and engine placement. Pack its disassembled parts into standard containers, count Kestrel loads/trips, and storyboard lunar-orbit assembly. Assess repeated flights and refuelling at order-of-magnitude level; refine plume/ejecta protection later.
+- [ ] **D04 — Container lander:** develop the [basic design](docs/designs/container-lander.md) using the [toy draft](docs/wave-1-toy-draft.md) for current packaging; draw folded, deployed, loaded, unloaded and hoisting configurations and check clearance, stability and access. Separately assess the engineering layout, transport and orbital assembly, repeated flights and refuelling; refine plume/ejecta protection later.
 - [ ] **D05 — Lunar outpost:** develop the [basic design](docs/designs/lunar-outpost.md); draw the starter habitat, separate EVA airlock, included rover/carrier and an expanded configuration using Earth-built modules; allocate receiving positions, supports, access and utilities.
 - [ ] **D06 — Included rover:** develop the [basic design](docs/designs/lunar-rover.md); define chassis, seated crew clearance, packed envelope, batteries, tools, restraints and unloading method; establish excursion and rescue/return limits.
 - [ ] **D07 — Check habitation and emergencies:** establish usable occupied volume, supported crew/visitor numbers, stowage, circulation, evacuation and contingency support across the station, ship, lander and outpost.
@@ -51,7 +54,7 @@ Basic design for each vehicle and base/habitat includes its silhouette, major co
 
 ## 3. Specify the modular play system and build simple prototypes
 
-- [ ] **P01 — Define interface families:** specify structural container locks, robot grapples, pressure passages, specialised utilities and the smaller shared equipment mounts.
+- [ ] **P01 — Define interface families:** develop candidate corner-magnet toy attachments and locating features, robot grapples, pressure passages, specialised utilities and smaller equipment mounts. Test retention and access; keep structural attachment, crew passage and utilities distinct.
 - [ ] **P02 — Publish a compatibility matrix:** show which modules/tools attach where, which adapters are needed and which connections provide services.
 - [ ] **P03 — Design simple surface transport:** choose the trolley/winch or sliding-cradle arrangement; define guides, anchoring, load retention, final alignment, support transfer and reuse for subsequent modules.
 - [ ] **P04 — Define the pressure-module connection:** design the occupied Kestrel berth, isolation hatches, vestibule and utility arrangement.
@@ -94,7 +97,7 @@ These documents capture the outputs of the design tasks above; they are not sepa
 - [ ] **C02 — Resolve retail bundling:** decide how the five headline entries are sold, what accompanies Kestrel/the tug, and which additions are separate. The outpost/rover inclusion is confirmed.
 - [ ] **C03 — Define materials and durability:** choose materials, wear/repair strategy, actual toy-weight targets and appropriate product-testing requirements.
 - [ ] **C04 — Plan packaging and storage:** check protection, display/storage footprint, assembly instructions and handling of small accessories.
-- [ ] **C05 — Review and commit current project changes:** include the naming updates, selected logo assets, updated design records and this task list in a reviewed Git commit.
+- [ ] **C05 — Review and commit current project changes:** review the current toy draft, glossary and vehicle updates, modularity prototype and concept images, together with any subsequent changes, before a Git commit.
 - [ ] **C06 — Maintain decision consistency:** update the brief, descriptions, physics rationale, task status and change log when a working assumption changes.
 
 ## Scope reminders

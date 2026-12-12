@@ -1,6 +1,6 @@
 # Crossroads 2081 — toyline design documentation
 
-**Crossroads 2081 is an adult collector toyline about cooperative space exploration, rescue, servicing and construction.** The current first wave contains five headline entries at 1:72 scale, including a lunar outpost playset supplied with its rover. Six physical designs are connected by interchangeable mission modules, standard cargo carriers and smaller vehicles carried by larger ones.
+**Crossroads 2081 is a space-construction toy concept about cooperative exploration, rescue, servicing and construction.** The current toy study aims to be operable by young people and appeal to collectors. The first wave contains five headline entries at a provisional 1:72 scale, including a lunar outpost playset supplied with its rover.
 
 The setting is Earth–Moon space around 2081, with preparations for a forthcoming Mars mission. The technology must follow known physics. The designs and dimensions are provisional; this is a concept project, not a flight-ready spacecraft programme or a manufacturing specification.
 
@@ -9,6 +9,8 @@ This documentation captures the material decisions, reasoning and unresolved iss
 ## Start here
 
 For the prioritised action checklist, see [outstanding tasks](TASKS.md). For the live site and deployment workflow, see [website publishing](docs/website-publishing.md).
+
+The [7 December toy draft](docs/wave-1-toy-draft.md) is the current working direction for toy audience, packaging and attachments where older descriptions differ. Its envelope, magnets and layouts are provisional. The separate [geometry interview](docs/container-geometry-handoff.md) retains open engineering alternatives and does not establish a one-to-one match with the toy.
 
 | Document | What it tells you |
 |---|---|
@@ -30,14 +32,14 @@ For the prioritised action checklist, see [outstanding tasks](TASKS.md). For the
 ## The current first wave
 
 1. **Crossroads — modular orbital assembly station:** a four-person LEO workshop and construction yard.
-2. **Kestrel — Earth–Moon cargo ship:** a two-person orbital transport carrying two standard containers and a separate utility tug.
+2. **Kestrel — Earth–Moon cargo ship:** a modular orbital transport with four proposed cargo berths and a separate tug berth still to be resolved.
 3. **Wren — utility tug:** a one-person chemical-propelled craft for local handling, inspection and assistance.
 4. **Heron — lunar container lander:** a two-person chemical-propelled vehicle that lifts and lowers one container with its own hoist.
-5. **Haven — lunar outpost playset, including Scout rover:** a short-stay two-person surface base built around a delivered pressure module, supplied with a two-person unpressurised battery rover.
+5. **Haven — lunar outpost playset, including Scout rover:** a surface base supplied with a two-person rover; the current toy draft proposes a pressurised Scout.
 
 These are five headline entries and six physical designs: the rover remains a vehicle but is included with the lunar outpost instead of occupying a standalone Wave 1 entry. Other bundles, complete inventories, prices and release packaging are not defined.
 
-The two confirmed carrying relationships are **Kestrel → Wren utility tug** and **Heron lander → container → Scout rover**. Carrying a complete lunar lander aboard Kestrel has not been established.
+The toy draft explores a separate Kestrel berth for Wren and direct transport of a container or Scout by Heron. Their connections and clearances remain to be demonstrated; carrying a complete assembled Heron aboard Kestrel has not been established.
 
 Crossroads 2081 names the toyline; Crossroads names its LEO station. All six names in the [Wave 1 naming roster](docs/wave-1-vehicles.md#naming-roster) are accepted. The selection of Wren, Heron, Haven and Scout is recorded in [DEC-008](docs/decision-log.md#dec-008--keep-wren-heron-haven-and-scout).
 

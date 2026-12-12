@@ -4,11 +4,20 @@ Shared language for the modular container toy concept.
 
 ## Language
 
+**Standard container envelope**:
+The common maximum size used to relate compatible containers, vehicle components and Scout across the toy system. Items within it can have distinct shapes and functions.
+
 **Smooth-shell container**:
 A container with a continuous rounded outer shell and two interchangeable, removable long-side panels.
 
 **Scout**:
-A pressurised lunar rover whose complete deployed vehicle fits within the standard container envelope and attaches directly to shared container interfaces for transport.
+A pressurised lunar rover that fits within the standard container envelope in its transport configuration and attaches from its top for transport. Its wheels may fold to fit the envelope.
+
+**Kestrel fuel/carrier module**:
+Kestrel’s central module, combining fuel storage with four surrounding cargo berths.
+
+**Heron carrier**:
+Heron's combined landing-leg and load-carrying component, which fits within one standard container envelope when folded and expands to carry one container.
 
 **Universal frame**:
 A proposed reusable carrier for custom container configurations. It is one candidate for the shared system, not a requirement for every item.
