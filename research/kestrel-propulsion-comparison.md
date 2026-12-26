@@ -6,6 +6,12 @@
 
 Kestrel must completely supply Heron for Wave 1, carry its own return and manoeuvring propellant, and remain within a five-day outbound Earth-orbit-to-lunar-orbit ceiling; under three days is desirable, subject to nuclear safety. Compare LLO and NRHO using the same actual cargo mission. Kestrel's size is open. An orbit, payload rating, engine rating, shield, departure window and credible trip time have not been established. The examples below do not demonstrate any of them.
 
+## Separate cargo-tug scenario
+
+Study a reusable, potentially slower NEP cargo tug as a separate fleet option alongside Kestrel and non-nuclear cargo transport. It does not replace Kestrel's Wave 1 supply obligation or relax its outbound time limit. Give each shipment an arrival deadline and compare the same delivered payload, route, return and service assumptions. Longer transit is acceptable in the scenario only when pre-positioning, inventory, scheduling and contingencies keep the receiving mission supplied. Include the additional vehicle, launches, rendezvous, handoffs, maintenance and infrastructure in the comparison.
+
+Use trajectory and subsystem budgets rather than specific impulse alone: vary thrust, electrical power, conversion, radiators, shield, reactor life, tanks, propellant and operations within explicit ranges, and report which assumptions change the result. Evaluate activation, approach to occupied facilities, servicing, abnormal trajectories and disposal; locations and safety boundaries remain to be established. ESA's RocketRoll is a preliminary source for these questions, not evidence that a tug is available or meets a Crossroads deadline. See the [ESA source analysis](esa-nuclear-plans-sources.md).
+
 ## Options to carry forward
 
 | Option | Evidence and provisional character | Principal system question |

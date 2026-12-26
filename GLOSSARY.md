@@ -4,6 +4,9 @@ Shared language for the modular container toy concept.
 
 ## Language
 
+**Suited astronaut**:
+A Crossroads 2081 figure wearing a helmet and protective suit for work outside a pressurised cabin.
+
 **Standard container envelope**:
 The common maximum size used to relate compatible containers, vehicle components and Scout across the toy system. Items within it can have distinct shapes and functions.
 

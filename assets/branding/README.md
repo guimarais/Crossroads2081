@@ -15,3 +15,7 @@ Use this design as the basis for further logo work.
 ## Exploration archive
 
 The [version 1 concept archive](concepts/v1/README.md) retains the original three boards and exact built-in image-generation prompts. Options A and B are archived alternatives; they are not the selected direction.
+
+## Predecessor identity
+
+[Crossroads 2030](crossroads-2030/README.md) includes a retro interpretation of the selected open crossroads mark.

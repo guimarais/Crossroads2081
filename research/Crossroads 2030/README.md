@@ -15,6 +15,14 @@ The first concept allocates 5 t for surface cargo and screens an 18 t translunar
 
 The packaging and site screen uses a 5.6 m folded cargo width, a provider-integrated departure stage below the fairing, and a 100 W average dormant-power objective. It compares de Gerlache Rim 2 and Mons Mouton Plateau for separate cargo and crew landing areas. [Cargo integration and site screen](integration-and-site-screen.md).
 
+The [integrated cargo reference case](integrated-cargo-reference-case.md) connects the preliminary geometry, mass, centre-of-gravity and commissioning assumptions and records the remaining provider and engineering checks. It is an analytical screen, not proof of fit or flight readiness.
+
+The [launch-stage habitat and nuclear-electric tug trade](launcher-stage-habitats-and-nep.md) explores uncrewed transport of lunar-base construction materials and resources, including radiation and the lunar landing handoff. It does not change the selected reference architecture.
+
+The [representative cargo radiation budget](cargo-radiation-budget.md) allocates illustrative electronics limits across the Earth-orbit spiral, reactor-powered transfer and lunar landing handoff; environmental and reactor transport calculations remain open.
+
+The [Earth departure and radiation screen](earth-spiral-radiation-screen.md) provides a reproducible preliminary tug trajectory and shows that the assumed 10 t propellant case has not closed a lunar delivery.
+
 ## Vehicles needed
 
 See the [vehicle roster](vehicle-roster.md) for the working mission and the named alternatives studied so far. The [support infrastructure inventory](support-infrastructure.md) covers lunar satellites, ground networks, orbital transport and refueling, and surface support.
