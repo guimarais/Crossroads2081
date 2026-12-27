@@ -4,6 +4,8 @@
 
 [Open the study webpage and vehicle schematic](../site-preview/crossroads-2030.html).
 
+For a project-wide assessment and prioritized internal and external reading, see the [study synthesis and reading guide](study-synthesis-and-reading-guide.md).
+
 ## Study decisions
 
 - **First occupancy.** The crew stays in the habitat once delivery, commissioning, site support and the crew return chain are ready. The study assesses timing from vehicle and infrastructure readiness.
@@ -22,6 +24,8 @@ The [launch-stage habitat and nuclear-electric tug trade](launcher-stage-habitat
 The [representative cargo radiation budget](cargo-radiation-budget.md) allocates illustrative electronics limits across the Earth-orbit spiral, reactor-powered transfer and lunar landing handoff; environmental and reactor transport calculations remain open.
 
 The [Earth departure and radiation screen](earth-spiral-radiation-screen.md) provides a reproducible preliminary tug trajectory and shows that the assumed 10 t propellant case has not closed a lunar delivery.
+
+The [cargo tug departure trade](cargo-tug-trajectory-trade.md) compares cargo, propellant, propulsion power and initial orbit in a simplified Earth–Moon screen; none of its cases is a complete lunar trajectory.
 
 ## Vehicles needed
 

@@ -4,6 +4,8 @@
 
 **Update, 26 December:** The [Earth departure screen](earth-spiral-radiation-screen.md) found that this mass and power case does not reach the Moon under its simple continuous-thrust trajectory. The 120-day schedule below remains an invented accounting exercise, not a feasible mission or radiation prediction. The actual schedule, belt exposure, handoff and all allocations remain open.
 
+A later [departure trade](cargo-tug-trajectory-trade.md) compares power, propellant, cargo and injection orbit with a simplified moving Moon. It still stops before lunar approach and does not provide radiation predictions.
+
 ## Shipment, vehicle and exposure timeline
 
 Ship **30 t of uncrewed cargo**: 15 t of prefabricated structural and habitat shell sections; 8 t of packaged water and other supplies; 4 t of installation equipment, power and control hardware; and 3 t of cargo carrier, attachment and protective packaging. These masses are illustrative, include packaging and are not an inventory or a landing rating. The water is not credited as shielding without an actual layout. The lunar lander, its propellant and its avionics fly separately and are **not included** in the 30 t. A purpose-built module or a stage-derived structural section may occupy the structural allocation, provided it meets the handling and radiation requirements.

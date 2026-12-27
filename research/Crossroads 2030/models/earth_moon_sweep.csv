@@ -1,0 +1,7 @@
+cargo_t,fuel_t,power_mw,start_alt_km,elapsed_days,fuel_used_t,max_earth_radius_km,closest_moon_km,time_closest_days,proxy_2k_to_35786k_days,above_35786k_days,stop
+30,10,1,400,83.481,10.0,40596,345103,82.607,68.357,0.0,propellant exhausted
+30,20,1,400,124.023,14.856,150003,268142,119.87,79.271,27.474,"150,000 km Earth radius screen boundary"
+15,10,1,400,83.481,10.0,127251,265242,82.75,54.513,17.1,propellant exhausted
+30,10,2,400,41.741,10.0,40589,345109,41.741,34.176,0.0,propellant exhausted
+30,10,1,20000,43.285,5.185,150003,261343,40.101,15.916,27.369,"150,000 km Earth radius screen boundary"
+30,20,2,400,62.129,14.884,150004,293183,57.722,39.642,13.849,"150,000 km Earth radius screen boundary"
